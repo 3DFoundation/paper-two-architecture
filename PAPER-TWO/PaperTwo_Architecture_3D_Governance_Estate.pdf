@@ -1,0 +1,4821 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R /Outlines 5 0 R /PageMode /UseOutlines >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R 22 0 R 24 0 R 26 0 R 28 0 R 30 0 R 32 0 R 34 0 R 36 0 R 38 0 R 40 0 R 42 0 R 44 0 R 46 0 R 48 0 R 50 0 R 52 0 R 54 0 R 56 0 R 58 0 R] /Count 27 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Outlines /First 68 0 R /Last 75 0 R /Count 8 >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 4877 >>
+stream
+BT
+/F2 18 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 734.0 Tm
+(3D GOVERNANCE ESTATE) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 706.0 Tm
+(FOUNDATIONAL RESEARCH SERIES * PAPER TWO OF THREE) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 686.0 Tm
+(Paper Title: Paper Two: Architecture: Governable Visibility, Structural Attribution, and Boundary) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 672.0 Tm
+(Verification - Runtime Authority Validity, Evidentiary Verification, Boundary Isolation, and) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 658.0 Tm
+(Non-Bypassable Enforcement Across Autonomous Systems) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 638.0 Tm
+(Author & Role: 3D Governance Estate Research Division) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 618.0 Tm
+(Document Classification: Foundational Research Paper \(Series Position: 2 of 3\)) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 598.0 Tm
+(Publication Date & Version: December 5, 2026 | Version 1.0 \(Canonical Release\)) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 578.0 Tm
+(Document Status & Canonical Repository: Published at 3D.Foundation \(Primary Canonical Hub; external) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 564.0 Tm
+(archives, reference repos, and standards channels operate as optional secondary discovery/validation) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 550.0 Tm
+(surfaces\)) Tj
+/F2 13 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 523.0 Tm
+(ABOUT THIS RESEARCH SERIES) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 500.0 Tm
+(This work belongs to a three-paper series from the 3D Governance Estate Research Division, anchored at) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 486.0 Tm
+(3D.Foundation. Each paper examines what happens as autonomous, distributed systems run faster and cross) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 472.0 Tm
+(more boundaries without shared oversight, verifiable authority, or clear accountability.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 452.0 Tm
+(Readers can read each paper on its own or follow the full arc from problem recognition to governance) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 438.0 Tm
+(architecture to institutional outcomes. Regardless of where a reader starts, 3D.Foundation holds the) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 424.0 Tm
+(authoritative version of the series.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 404.0 Tm
+(When autonomous software acts across teams, services, and external boundaries, institutions face) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 390.0 Tm
+(recurring questions:) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 371.0 Tm
+(* Who acted?) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 352.0 Tm
+(* Under what authority, delegation scope, and live validity?) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 333.0 Tm
+(* Can active authority be revoked or intervened upon at runtime before state commits?) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 314.0 Tm
+(* Can causal lineage and evidence of what actually occurred be proven rather than reconstructed from) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 300.0 Tm
+(trust or post-hoc logs?) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 281.0 Tm
+(* Can state changes be checked against boundary invariants before commitment?) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 262.0 Tm
+(* Can accountability hold as autonomy and scale grow?) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 239.0 Tm
+(Governance Dependency Chain & Series Progression) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 215.0 Tm
+(Series Governance Dependency Chain) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 194.0 Tm
+(Visibility   -> Authority   -> Verification   -> Settlement   -> Institutional Accountability) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 174.0 Tm
+(Paper One: Visibility Paper Two: Authority + Verification Paper Three: Settlement + Accountability) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 154.0 Tm
+(Each stage depends structurally on what precedes it: visibility without authority cannot prove who holds) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 140.0 Tm
+(valid power to act; authority without pre-commitment verification cannot prove boundary compliance before) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 126.0 Tm
+(state mutates; and runtime verification without institutional settlement and accountability leaves) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 112.0 Tm
+(obligations unresolved across organizations. Economic pressure from autonomous scale and risk exposure) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 98.0 Tm
+(makes that dependency chain consequential for boards-while Paper Three addresses institutional settlement) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 84.0 Tm
+(and accountability in full.) Tj
+/F1 8.5 Tf
+0.42 0.45 0.50 rg
+1 0 0 1 54 34.0 Tm
+(3D Governance Estate - Paper Two: Architecture \(3D.Foundation\)   |   Page 1 of 27) Tj
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 6189 >>
+stream
+BT
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 738.0 Tm
+(Dependency Failure Analysis \(What Breaks When Any Link Is Removed\): \(1\) Remove Visibility -> runtime) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 724.0 Tm
+(authority cannot be bound to an execution locus or causal path; \(2\) Remove Runtime Authority ->) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 710.0 Tm
+(pre-commitment verification lacks a live, unrevoked principal and delegation scope; \(3\) Remove) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 696.0 Tm
+(Pre-Commitment Verification -> downstream settlement lacks tamper-evident boundary proof; \(4\) Remove) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 682.0 Tm
+(Institutional Settlement -> accountability lacks cross-entity closure and enforceable finality.) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 659.0 Tm
+(How Each Oversight Node Reads the Dependency Chain \(Visibility -> Authority -> Verification ->) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 644.0 Tm
+(Settlement -> Accountability\)) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 624.0 Tm
+(* Legal, General Counsel & Boards: Authority -> Verification -> Liability & Accountability \(Who held valid,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 610.0 Tm
+(unrevoked authority at commitment, and what proof survives scrutiny?\)) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 591.0 Tm
+(* Regulators & Compliance Leaders: Visibility -> Verification -> Oversight & Stop-Control \(Can boundary) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 577.0 Tm
+(transitions be halted pre-commitment and audited against live revocation?\)) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 558.0 Tm
+(* Enterprise Architects & Engineers: Signals -> Localization & Attribution -> Boundary Verification \(How do) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 544.0 Tm
+(uncoordinated boundary events become deterministic, non-bypassable checks?\)) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 525.0 Tm
+(* Auditors & Assurance Specialists: Boundary Evidence -> Pre-Commitment Attestation -> Falsifiable) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 511.0 Tm
+(Assurance \(Which claims hold before state mutates, and where does Paper Three settlement begin?\)) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 488.0 Tm
+(Where You Are, How You Got Here, and What Comes Next) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 468.0 Tm
+(* How You Got Here \(Paper One - Foundation\): Paper One: Foundation: Visibility Before Governance:) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 454.0 Tm
+(Institutional Scaling Friction, Informational Entropy, and the Verification Threshold in Autonomous) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 440.0 Tm
+(Environments \(published November 15, 2026\) mapped the breakdown. It showed how delegation without steady) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 426.0 Tm
+(oversight, flat controls, compute friction, and lost context widen the gap between stated intent and) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 412.0 Tm
+(verifiable runtime action-making visibility a requirement before verification, trust, or governance can) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 398.0 Tm
+(hold.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 379.0 Tm
+(* Where You Are Now \(Paper Two - Architecture\): Paper Two: Architecture: Governable Visibility,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 365.0 Tm
+(Structural Attribution, and Boundary Verification \(published December 5, 2026\) presents a governance) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 351.0 Tm
+(architecture specification and justification framework centered on runtime authority validity,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 337.0 Tm
+(evidentiary verification, structural attribution, structural attestation, and pre-commitment boundary) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 323.0 Tm
+(gating as a non-destructive overlay over existing systems. Prior to publication, the architecture) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 309.0 Tm
+(underwent structured, weakness-seeking internal evaluation, with a publication-safe subset presented here) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 295.0 Tm
+(to support independent scrutiny across technical, governance, legal, assurance, audit, executive, and) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 281.0 Tm
+(regulatory reviewers.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 262.0 Tm
+(* What Comes Next \(Paper Three - Outcomes\): Paper Three: Outcomes: Governance in the Dimensional Era:) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 248.0 Tm
+(Settlement, Institutional Accountability, and Governance in the Compute Era \(scheduled January 8, 2027\)) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 234.0 Tm
+(examines institutional, regulatory, economic, and settlement consequences once verification-backed) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 220.0 Tm
+(architecture is evaluated.) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 197.0 Tm
+(The Research Arc) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 173.0 Tm
+([Stage & Date | Role & Core Question | Reader Takeaway]) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 153.0 Tm
+(* Paper One: FoundationNov 15, 2026 \(Published\) - Maps scaling friction, flat controls, informational) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 139.0 Tm
+(loss, and the authenticity gap.Question: What breaks down as autonomy scales, and why does visibility) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 125.0 Tm
+(come first? - Visibility is a prerequisite before verification, trust, or durable governance can hold.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 106.0 Tm
+(* Paper Two: ArchitectureDec 5, 2026 \(Current Paper\) - Presents a governance architecture specification) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 92.0 Tm
+(and justification framework combining runtime authority validity, governable visibility, structural) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 78.0 Tm
+(attribution, structural attestation, and pre-commitment verification as an overlay.Question: Why is this) Tj
+/F1 8.5 Tf
+0.42 0.45 0.50 rg
+1 0 0 1 54 34.0 Tm
+(3D Governance Estate - Paper Two: Architecture \(3D.Foundation\)   |   Page 2 of 27) Tj
+ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 11 0 R /Annots [60 0 R 61 0 R 62 0 R 63 0 R 64 0 R 65 0 R 66 0 R] >>
+endobj
+11 0 obj
+<< /Length 6138 >>
+stream
+BT
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 738.0 Tm
+(architecture necessary over alternatives, and how do you prove authority, intervention, and evidence at) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 724.0 Tm
+(runtime? - Testable structural invariants, explicit why-not-alternatives justification, non-deployment) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 710.0 Tm
+(boundaries, adversarial resilience, and regulator-question alignment without replacing existing) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 696.0 Tm
+(infrastructure.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 677.0 Tm
+(* Paper Three: OutcomesJan 8, 2027 \(Forthcoming\) - Examines institutional, regulatory, economic, and) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 663.0 Tm
+(settlement consequences once verification mechanics exist.Question: What follows for oversight,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 649.0 Tm
+(liability, and institutions? - How verification-backed architecture shapes institutional accountability,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 635.0 Tm
+(settlement finality, and regulatory oversight.) Tj
+/F2 13 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 608.0 Tm
+(TESTING AND DISCLOSURE NOTICE) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 585.0 Tm
+(Paper Two is presented as a governance architecture specification, justification framework, and) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 571.0 Tm
+(evaluation model rather than a claim of validated global production scale. Throughout this paper, four) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 557.0 Tm
+(levels of support are kept strictly separate: \(1\) architectural specification \(structural interfaces and) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 543.0 Tm
+(invariants\), \(2\) architectural reasoning \(failure-mode analysis and comparative justification\), \(3\)) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 529.0 Tm
+(controlled evaluation \(weakness-seeking internal checks and staging/sandbox runs\), and \(4\) empirical) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 515.0 Tm
+(validation \(broad live-production benchmarks\).) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 495.0 Tm
+(Before publication, internal checks exercised boundary conditions, authority validity and revocation) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 481.0 Tm
+(paths, escalation paths, containment behavior, load and contention stress, recovery paths, authority) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 467.0 Tm
+(chains, adversarial bypass/spoofing attempts, and record integrity. Specific thresholds, internal) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 453.0 Tm
+(constants, numeric tuning parameters, test procedures, implementation blueprints, and sensitive design) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 439.0 Tm
+(details are withheld under Rule 26A \(the rule keeping internal mechanics and invention-enabling details) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 425.0 Tm
+(out of public releases so evaluators can judge structure without receiving an implementation or) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 411.0 Tm
+(replication blueprint\).) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 391.0 Tm
+(Why Specification Detail and Empirical Caution Coexist: Readers may notice a deliberate tension between) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 377.0 Tm
+(concrete architectural structure-which specifies crisp interfaces, invariants, and state transitions so) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 363.0 Tm
+(engineers and evaluators can test real boundaries-and cautious empirical language. That tension is) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 349.0 Tm
+(intentional and honest: specifying a concrete boundary interface does not by itself prove global) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 335.0 Tm
+(production scale, tail latency under peak enterprise load, or universal cross-system empirical) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 321.0 Tm
+(validation. External deployment evidence beyond controlled staging, sandbox, and canary runs remains open) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 307.0 Tm
+(work that no amount of manuscript drafting can substitute for. Showing selected examples does not mean) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 293.0 Tm
+(every test is listed, and withholding internal artifacts does not mean tests were skipped. In short, this) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 279.0 Tm
+(paper argues architectural necessity and structural falsifiability, not completed global empirical proof.) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 256.0 Tm
+(RESPONSIBILITY-NODE ROUTING & PAGE INDEX \(DIGITAL + PRINT NAVIGATION\)) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 235.0 Tm
+(Click any entry path below \(digital PDF\), open the Bookmarks sidebar, or flip directly to the printed) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 221.0 Tm
+(page number:) Tj
+/F2 9.5 Tf
+0.145 0.388 0.922 rg
+1 0 0 1 62 202.0 Tm
+(-> Executive & Regulatory Brief \(Boards, CROs, General Counsel, Regulators\) ........ \(p. 4\)) Tj
+/F2 9.5 Tf
+0.145 0.388 0.922 rg
+1 0 0 1 62 183.0 Tm
+(-> Section III - Macro-Topology, Competing Alternatives & Non-Bypassable Chokepoint ........ \(p. 6\)) Tj
+/F2 9.5 Tf
+0.145 0.388 0.922 rg
+1 0 0 1 62 164.0 Tm
+(-> Section V - Runtime Authority Validity, Cartography & Structural Attribution ........ \(p. 11\)) Tj
+/F2 9.5 Tf
+0.145 0.388 0.922 rg
+1 0 0 1 62 145.0 Tm
+(-> Section VI - Clearinghouse Membrane, Adversarial Challenge & Non-Deployment ........ \(p. 13\)) Tj
+/F2 9.5 Tf
+0.145 0.388 0.922 rg
+1 0 0 1 62 126.0 Tm
+(-> Section VII - Consolidated Visibility Lens & Mid-Flight Revocation Walkthrough ........ \(p. 18\)) Tj
+/F2 9.5 Tf
+0.145 0.388 0.922 rg
+1 0 0 1 62 107.0 Tm
+(-> Appendix A & B - Sanitized Formalization, Metric Ladder \(M1-M7\) & Evaluation ........ \(p. 19\)) Tj
+/F2 9.5 Tf
+0.145 0.388 0.922 rg
+1 0 0 1 62 88.0 Tm
+(-> Appendix D - Regulator Questions, Governance & Stakeholder Alignment ........ \(p. 23\)) Tj
+/F1 8.5 Tf
+0.42 0.45 0.50 rg
+1 0 0 1 54 34.0 Tm
+(3D Governance Estate - Paper Two: Architecture \(3D.Foundation\)   |   Page 3 of 27) Tj
+ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 13 0 R /Annots [67 0 R] >>
+endobj
+13 0 obj
+<< /Length 5809 >>
+stream
+BT
+/F2 9.5 Tf
+0.145 0.388 0.922 rg
+1 0 0 1 62 738.0 Tm
+(-> Section VIII - The Architectural Handoff to Paper Three ........ \(p. 25\)) Tj
+/F2 13 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 711.0 Tm
+(EXECUTIVE & REGULATORY BRIEF: WHY EXISTING GOVERNANCE BREAKS UNDER RUNTIME) Tj
+/F2 13 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 694.0 Tm
+(AUTONOMY) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 671.0 Tm
+(Written in plain language for Board Members, Chief Risk Officers, General Counsel, Privacy Counsel,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 657.0 Tm
+(Compliance Leaders, and Regulators.) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 634.0 Tm
+(Board & Executive At-a-Glance Takeaway \(Plain-Language Summary\)) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 614.0 Tm
+(1. Core Exposure: Autonomous software agents act continuously and delegate tasks across boundaries at) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 600.0 Tm
+(machine speed-meaning an action can execute after permissions change, expire, or fall out of scope.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 581.0 Tm
+(2. Why Current Controls Fail: Upfront login checks happen too early, and post-incident logs happen too) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 567.0 Tm
+(late; neither stops an unauthorized state change before it commits or proves live authority at execution.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 548.0 Tm
+(3. Architectural Solution: Paper Two specifies a pre-commitment verification checkpoint at system) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 534.0 Tm
+(boundaries that verifies live authority, delegation scope, and execution location before consequential) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 520.0 Tm
+(actions take effect.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 501.0 Tm
+(4. Incremental Adoption: The control layer attaches non-destructively over existing infrastructure,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 487.0 Tm
+(allowing organizations to pilot high-consequence boundaries without replacing core systems.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 467.0 Tm
+(Traditional organizational governance assumes a human or a well-bounded tool initiates an action,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 453.0 Tm
+(permissions are checked up front, and if something goes wrong later, logs and audits can reconstruct what) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 439.0 Tm
+(happened. That model breaks down when autonomous software systems act continuously, delegate tasks to) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 425.0 Tm
+(other agents or services, and cross internal or external boundaries at machine speed.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 405.0 Tm
+(When systems act faster than oversight can check them, four practical failures appear:) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 386.0 Tm
+(1. Checking Too Early or Only After the Fact: An approval or permission check at login or request start) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 372.0 Tm
+(does not guarantee that authority is still valid, unrevoked, or within scope when a downstream state) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 358.0 Tm
+(change actually occurs-and post-hoc logs only explain damage after a boundary has already been crossed.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 339.0 Tm
+(2. Unclear Authority & Delegation Chains: When autonomous workflows chain across services and agents,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 325.0 Tm
+(leadership and legal counsel struggle to prove who held valid authority, what scope was delegated, and) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 311.0 Tm
+(whether a stop or revocation order took effect in time.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 292.0 Tm
+(3. Noisy Signals & Missing Proof: More dashboards and raw logs do not give boards, auditors, or) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 278.0 Tm
+(regulators reliable proof of what happened; high event volume can obscure unauthorized or conflicting) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 264.0 Tm
+(transitions unless boundary signals are structured and tied to verifiable checks.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 245.0 Tm
+(4. Exposure to Wholesale Infrastructure Replacement: Executives hesitate to adopt stronger runtime) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 231.0 Tm
+(controls if they believe it requires rebuilding core systems from scratch.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 211.0 Tm
+(What Paper Two specifies instead is a non-destructive control layer placed at system boundaries: it) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 197.0 Tm
+(captures boundary signals cleanly, ties actions to where they happen and who holds valid live authority,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 183.0 Tm
+(checks critical transitions before state changes commit, and halts or quarantines unverified) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 169.0 Tm
+(actions-generating verifiable records without requiring organizations to replace their existing) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 155.0 Tm
+(technology stack.) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 132.0 Tm
+(Shifted Institutional Assumptions & Cost of Leaving Boundaries Unverified) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 112.0 Tm
+(* Assumption Shift 1 - Entry Check -> Live Runtime Authority: Organizations can no longer assume that) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 98.0 Tm
+(permission granted at login or request start remains valid when downstream state mutates; live, unrevoked) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 84.0 Tm
+(authority must be proven at the boundary.) Tj
+/F1 8.5 Tf
+0.42 0.45 0.50 rg
+1 0 0 1 54 34.0 Tm
+(3D Governance Estate - Paper Two: Architecture \(3D.Foundation\)   |   Page 4 of 27) Tj
+ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 15 0 R >>
+endobj
+15 0 obj
+<< /Length 6081 >>
+stream
+BT
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 738.0 Tm
+(* Assumption Shift 2 - Post-Hoc Reconstruction -> Pre-Commitment Proof: Organizations can no longer rely) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 724.0 Tm
+(on after-the-fact log reconstruction to answer legal, audit, or regulatory scrutiny once machine-speed) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 710.0 Tm
+(delegation outpaces manual review; boundary attestation must precede commitment.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 691.0 Tm
+(* Assumption Shift 3 - Stack Replacement -> Non-Destructive Overlay: Strengthening runtime control does) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 677.0 Tm
+(not require tearing out core platforms; boundary gating attaches incrementally at high-consequence) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 663.0 Tm
+(crossings.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 644.0 Tm
+(* Cost of Inaction \(What Happens Without Boundary Verification\): Leaving boundaries ungated compounds) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 630.0 Tm
+(silent execution under revoked or out-of-scope authority, unreconstructible liability gaps across) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 616.0 Tm
+(multi-agent delegations, and disruptive reactive shutdowns after downstream state has already committed.) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 593.0 Tm
+(Executive Reader Map & Visual Dependency Chain \(Where You Are & Why This Matters\)) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 569.0 Tm
+(Executive Reader Map & Trilogy Progression) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 548.0 Tm
+(PROBLEM \(Paper One\) Visibility collapses under autonomous scale -> CONSEQUENCE \(Governance Gap\)) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 534.0 Tm
+(Governance cannot prove live authority, lineage, or boundary compliance -> PAPER TWO \(Current Paper\)) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 520.0 Tm
+(Specifies runtime authority validity, attribution, attestation & boundary gates -> PAPER THREE) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 506.0 Tm
+(\(Forthcoming\) Defines institutional, regulatory & settlement accountability at scale) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 486.0 Tm
+(Executive & Oversight Reading Paths \(No Simplification Required\): \(1\) Strategic & Board Orientation \(5) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 472.0 Tm
+(min\): Read Executive Brief + Section VII Consolidated Visibility Lens + Appendix D Regulator Questions.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 458.0 Tm
+(\(2\) Architecture & Risk Scrutiny \(15 min\): Follow Diagrams 1-5 across Sections III-VI alongside the) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 444.0 Tm
+(Section III Alternatives Matrix and Section VI Adversarial Self-Challenge & Non-Deployment Conditions.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 430.0 Tm
+(\(3\) Audit, Assurance & Standards Review: Inspect Appendices A-C \(Metric Ladder M1-M7 and) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 416.0 Tm
+(Claim-to-Evidence Matrix C1-C5\).) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 393.0 Tm
+(PART 1 OF 5: ARCHITECTURE) Tj
+/F2 13 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 365.0 Tm
+(SECTION I - FROM PROBLEM DIAGNOSIS TO GOVERNANCE ARCHITECTURE SPECIFICATION) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 342.0 Tm
+(Paper One showed why post-hoc logs, static permission checks at entry, and manual audit trails lose) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 328.0 Tm
+(ground when autonomous workflows branch across boundaries. Knowing that visibility comes first answers) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 314.0 Tm
+(what is missing; it does not specify the boundaries, live authority checks, attribution bindings,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 300.0 Tm
+(attestation proofs, or state transitions required to prevent unverified actions from taking hold.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 280.0 Tm
+(This paper follows a strict rule: specify structural containment and verifiable authority before asking) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 266.0 Tm
+(for trust. Governance without verifiable runtime evidence risks becoming mere documentation of trust) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 252.0 Tm
+(rather than proof of control. Rather than asking readers to trust good intentions, aspirational) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 238.0 Tm
+(principles, or broad labels, this specification defines a governance architecture built around runtime) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 224.0 Tm
+(authority validity, governable visibility, structural attribution, structural attestation, and) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 210.0 Tm
+(pre-commitment boundary verification-blocking unattested or unauthorized actions from passing as valid.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 196.0 Tm
+(Where a label or category competes with how a mechanism actually works, how the mechanism works comes) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 182.0 Tm
+(first.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 162.0 Tm
+(This architecture is one expression of a wider deterministic pattern across the estate:) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 142.0 Tm
+(Stabilization   -> Determinism   -> Verification   -> Governability) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 122.0 Tm
+(Across the estate, that pattern shows up in different forms-keeping workflows coherent and recoverable) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 108.0 Tm
+(when upstream signals clash, keeping identity and trust consistent across domains, and enforcing boundary) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 94.0 Tm
+(checks and authority validity at runtime. Paper Two specifies the visibility, runtime authority,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 80.0 Tm
+(attestation, and pre-commitment verification architecture of that pattern while leaving institutional) Tj
+/F1 8.5 Tf
+0.42 0.45 0.50 rg
+1 0 0 1 54 34.0 Tm
+(3D Governance Estate - Paper Two: Architecture \(3D.Foundation\)   |   Page 5 of 27) Tj
+ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 17 0 R >>
+endobj
+17 0 obj
+<< /Length 5909 >>
+stream
+BT
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 738.0 Tm
+(settlement and clearinghouse finality to Paper Three.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 718.0 Tm
+(Across organizations-spanning Regulators, Law Firms, Privacy Counsel, General Counsel, Compliance) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 704.0 Tm
+(Leaders, Audit Leaders, AI Governance Leaders, Runtime Governance Practitioners, AI Assurance) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 690.0 Tm
+(Specialists, Enterprise Architects, CTOs, CISOs, Chief Risk Officers, Board Members, Standards) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 676.0 Tm
+(Professionals, and Verification & Evidence Infrastructure teams-the same strain appears when systems act) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 662.0 Tm
+(faster than records can prove who held valid authority at the moment of execution. Recording more events) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 648.0 Tm
+(after the fact does not fix that strain if an action already crossed a boundary without live authority) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 634.0 Tm
+(proof or pre-commitment attestation.) Tj
+/F2 13 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 607.0 Tm
+(SECTION II - WHY STRUCTURAL DIAGRAMS & ARCHITECTURAL JUSTIFICATION ARE REQUIRED) Tj
+/F2 13 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 590.0 Tm
+(FOR SCRUTINY) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 567.0 Tm
+(Under Rule 26A, evaluators do not receive source code, numeric thresholds, or internal wiring blueprints.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 553.0 Tm
+(Verbal descriptions alone cannot show whether a boundary gate eliminates bypass paths, whether authority) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 539.0 Tm
+(validity is checked prior to state commitment, or whether telemetry capture stays isolated from) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 525.0 Tm
+(operational execution. To let reviewers test structural claims without exposing implementation or) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 511.0 Tm
+(replication blueprints, each mechanism in this paper is paired with a single-purpose structural diagram) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 497.0 Tm
+(that isolates one invariant at a time, alongside explicit comparative justification against alternative) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 483.0 Tm
+(approaches:) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 464.0 Tm
+(* Diagram 1 \(Governance Cognition Stack - Section III\): Tests sequence separation-showing how) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 450.0 Tm
+(observation, localization, causal authority binding, and institutional settlement sit in strict order.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 431.0 Tm
+(* Diagram 2 \(Macro-Topology Architecture - Section III\): Tests boundary containment-showing how governed) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 417.0 Tm
+(transitions route through a single chokepoint while unmediated paths stop at the wall.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 398.0 Tm
+(* Diagram 3 \(The Interception Layer - Section IV\): Tests signal isolation-showing how boundary variance) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 384.0 Tm
+(is captured and moved over a separate conduit without leaking into execution traffic.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 365.0 Tm
+(* Diagram 4 \(The Observational Layer - Section V\): Tests attribution and authority completeness-showing) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 351.0 Tm
+(how runtime coordinates, delegation lineage, and live authority validity join before verification.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 332.0 Tm
+(* Diagram 5 \(The Non-Destructive Overlay & State-Transition Gate - Section VI\): Tests pre-execution) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 318.0 Tm
+(gating and runtime intervention-showing how candidate transitions resolve into explicit governance states) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 304.0 Tm
+(without replacing existing infrastructure.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 284.0 Tm
+(Why This Matters \(Architectural Orientation - Section III\): Before examining individual boundary) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 270.0 Tm
+(mechanisms, Section III establishes why existing logging, observability, entry-level IAM, and) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 256.0 Tm
+(decentralized sidecar tools cannot stop unauthorized actions mid-flight-and why every governed transition) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 242.0 Tm
+(must cross a single Non-Bypassable Chokepoint before downstream state mutates.) Tj
+/F2 13 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 215.0 Tm
+(SECTION III - MACRO-TOPOLOGY, WHY ALTERNATIVES FALL SHORT & THE NON-BYPASSABLE) Tj
+/F2 13 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 198.0 Tm
+(CHOKEPOINT) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 175.0 Tm
+(When multi-agent workflows run across services, queues, and external interfaces on a flat plane, two) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 161.0 Tm
+(structural failure modes recur:) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 142.0 Tm
+(1. Unseparated Layers: Mixing raw signal capture, transport, authority evaluation, and verification) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 128.0 Tm
+(inside one shared path lets noisy or malformed traffic overwhelm verification checks or leak state across) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 114.0 Tm
+(boundaries.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 95.0 Tm
+(2. Bundled Functions With Bypass Routes: When a single component consolidates capture, evaluation, and) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 81.0 Tm
+(enforcement within one unsegmented boundary, any unmonitored shortcut, side channel, stale token, or) Tj
+/F1 8.5 Tf
+0.42 0.45 0.50 rg
+1 0 0 1 54 34.0 Tm
+(3D Governance Estate - Paper Two: Architecture \(3D.Foundation\)   |   Page 6 of 27) Tj
+ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 19 0 R >>
+endobj
+19 0 obj
+<< /Length 6447 >>
+stream
+BT
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 738.0 Tm
+(secondary path around that point becomes a way through without pre-commitment verification.) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 715.0 Tm
+(Why Competing Approaches Alone Are Insufficient \(Architectural Justification\)) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 694.0 Tm
+(Executives, general counsel, auditors, and regulators routinely ask whether existing governance and) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 680.0 Tm
+(engineering building blocks-such as append-only logs, APM/observability suites, static IAM/RBAC/ABAC) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 666.0 Tm
+(checks at entry, or policy engines-can satisfy these requirements on their own. Each alternative solves) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 652.0 Tm
+(part of a system's operational need, yet each leaves a structural gap when autonomous agents act) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 638.0 Tm
+(concurrently across boundaries:) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 615.0 Tm
+([Existing Approach | What It Does Well | Why It Falls Short Alone Under Autonomous Boundary) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 600.0 Tm
+(Execution]) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 580.0 Tm
+(* Application & Audit Logs - Provides chronological event history for forensic review and incident) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 566.0 Tm
+(investigation. - Operates post-hoc \(after a boundary crossing or state mutation has already occurred\).) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 552.0 Tm
+(Cannot block an unauthorized action at runtime or prove live authority at the instant of commitment.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 533.0 Tm
+(* Observability & Telemetry Platforms - Tracks system health, latency, traces, metrics, and error rates) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 519.0 Tm
+(across distributed services. - Designed for operational performance and debugging rather than binding) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 505.0 Tm
+(delegation chains, verifying live authority validity, or halting unattested transitions before state) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 491.0 Tm
+(commits.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 472.0 Tm
+(* Static Entry IAM / Policy Engines - Evaluates identity or policy rules at session start, API gateway) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 458.0 Tm
+(entry, or declarative evaluation time. - Vulnerable to mid-flight delegation drift, revoked/expired) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 444.0 Tm
+(authority between check and commit, unmonitored side-channel paths, and lack of bound pre-commitment) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 430.0 Tm
+(attestation evidence.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 411.0 Tm
+(* Decentralized Sidecars / Mesh Consensus - Distributes policy enforcement or peer agreement across nodes) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 397.0 Tm
+(without a single centralized processing point. - Under concurrency and partial visibility, asynchronous) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 383.0 Tm
+(state divergence or unmediated routes allow split-brain commits or bypass paths unless anchored to a) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 369.0 Tm
+(non-bypassable boundary chokepoint.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 349.0 Tm
+(Why These Layers Rather Than Another Arrangement: Enterprise architects rightly ask why the specification) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 335.0 Tm
+(separates interception, observation \(localization plus attribution and runtime authority binding\), and) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 321.0 Tm
+(pre-commitment boundary gating rather than merging them or ordering them differently. Each layer) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 307.0 Tm
+(addresses a distinct failure mode that cannot be solved downstream: \(a\) if uncoordinated boundary signals) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 293.0 Tm
+(are not stabilized and isolated first, downstream checks evaluate colliding noise; \(b\) if runtime) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 279.0 Tm
+(location, delegation lineage, and live authority validity are not bound before gating, the verification) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 265.0 Tm
+(gate cannot tell which execution path, delegated scope, or active authority it is evaluating; and \(c\) if) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 251.0 Tm
+(gating sits after state commitment instead of at a non-bypassable boundary chokepoint, verification) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 237.0 Tm
+(collapses back into post-hoc logging.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 217.0 Tm
+(Layer Irremovability Test \(Why No Layer Can Be Removed Without Breaking the Chain\): A reviewer may) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 203.0 Tm
+(challenge specific boundary mechanisms, yet removing any layer reopens a structural failure mode: \(1\)) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 189.0 Tm
+(remove the Interception Layer \(Section IV\), and concurrent agent variance collides unindexed before) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 175.0 Tm
+(checks can run; \(2\) remove Cartography or Structural Attribution \(Section V\), and the gate loses either) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 161.0 Tm
+(execution locus or live delegation/revocation validity; \(3\) remove the Clearinghouse Membrane \(Section) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 147.0 Tm
+(VI\), and pre-commitment enforcement reverts to post-hoc logging after state has already mutated.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 127.0 Tm
+(Why Incremental Tool Evolution and Operational Governance Process Alone Are Not Enough: Even as logging,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 113.0 Tm
+(observability, IAM, and policy tools improve, designs that check authority mainly at entry, rely on) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 99.0 Tm
+(post-hoc audit trails, or depend primarily on human/operational governance processes face a structural) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 85.0 Tm
+(timing gap when autonomous workflows execute faster than manual review or span asynchronous boundaries.) Tj
+/F1 8.5 Tf
+0.42 0.45 0.50 rg
+1 0 0 1 54 34.0 Tm
+(3D Governance Estate - Paper Two: Architecture \(3D.Foundation\)   |   Page 7 of 27) Tj
+ET
+endstream
+endobj
+20 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 21 0 R >>
+endobj
+21 0 obj
+<< /Length 5765 >>
+stream
+BT
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 738.0 Tm
+(Strong operational governance remains essential-but without runtime authority checks, boundary isolation,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 724.0 Tm
+(and pre-commitment gating, process rules still rely on trust or after-the-fact reconstruction rather than) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 710.0 Tm
+(structural enforcement.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 690.0 Tm
+(Competing Governance Paradigms \(Architectural Necessity vs. Design Preference\): Scholarly and engineering) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 676.0 Tm
+(traditions generally organize autonomous system control around four competing paradigms: \(1\)) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 662.0 Tm
+(observability-first \(assuming richer telemetry and post-hoc tracing resolve risk\), \(2\) entry-IAM-first) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 648.0 Tm
+(\(assuming perimeter identity and static policy checks at session start suffice\), \(3\)) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 634.0 Tm
+(decentralized-policy-first \(assuming local sidecars or asynchronous mesh consensus can enforce invariants) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 620.0 Tm
+(without a boundary chokepoint\), and \(4\) process-first \(assuming human review committees, SOPs, and) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 606.0 Tm
+(periodic audits govern machine-speed delegation\). Paper Two adopts Runtime Authority Validity paired with) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 592.0 Tm
+(Pre-Commitment Verification not as an aesthetic preference, but because each competing paradigm leaves an) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 578.0 Tm
+(unclosed temporal or structural gap-acting either after state mutates, too early before mid-flight) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 564.0 Tm
+(revocation, or without a non-bypassable evaluation boundary.) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 541.0 Tm
+(Inline Diagram 1: Governance Cognition Stack) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 520.0 Tm
+([1. OBSERVE]   -> [2. LOCATE]   -> [3. ATTRIBUTE & AUTH]   -> [4. SETTLE]) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 500.0 Tm
+(\(Paper One: \(Paper Two: \(Paper Two: \(Paper Three:) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 480.0 Tm
+(Visibility\) Cartography\) Structural Attribution, Settlement &) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 460.0 Tm
+(Runtime Authority & Gating\) Clearinghouse\)) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 440.0 Tm
+(Self-Contained Scope: Maps how institutional recognition \(Observe\) moves into localization \(Locate\) and) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 426.0 Tm
+(causal lineage/live authority binding & gating \(Attribute & Auth\) in Paper Two, and then into) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 412.0 Tm
+(institutional resolution \(Settle\) in Paper Three.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 392.0 Tm
+(Why a Non-Bypassable Chokepoint Over Decentralized or Mesh-Only Governance: Alternative designs often) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 378.0 Tm
+(rely on distributed policy sidecars, local agent self-checks, or asynchronous mesh consensus without a) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 364.0 Tm
+(mandatory boundary chokepoint. Under high concurrency, decentralized checks without a single) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 350.0 Tm
+(non-bypassable evaluation boundary allow conflicting local states, split-brain commits, and unmonitored) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 336.0 Tm
+(side-channel transitions to mutate downstream systems before global consensus settles. Defining a) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 322.0 Tm
+(Non-Bypassable Chokepoint ensures that every governed transition crosses one structural evaluation) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 308.0 Tm
+(boundary-enabling live runtime intervention, revocation enforcement, and pre-commitment attestation while) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 294.0 Tm
+(stopping unmediated paths before downstream state changes take effect.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 274.0 Tm
+(Architectural Topology Note \(Logical Invariant vs. Physical Bottleneck\): A Non-Bypassable Chokepoint) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 260.0 Tm
+(defines a mandatory logical evaluation invariant-every governed boundary transition must traverse an) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 246.0 Tm
+(authorized gate instance before state mutates-rather than forcing all global traffic through a single) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 232.0 Tm
+(centralized hardware bottleneck. Federated, regional, or horizontally scaled gate instances preserve this) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 218.0 Tm
+(invariant provided boundary routing remains closed and revocation/partition bounds \(Section VI\) are) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 204.0 Tm
+(enforced.) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 181.0 Tm
+(Inline Diagram 2: Macro-Topology Architecture) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 160.0 Tm
+([Upstream / Autonomous Execution Paths]) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 140.0 Tm
+(   ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 120.0 Tm
+(  \(Governed Path\)   \(Unmediated / Bypass Attempt\)) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 100.0 Tm
+(                                                                         ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 80.0 Tm
+(  Boundary Isolation Wall     Blocked at Boundary /  ) Tj
+/F1 8.5 Tf
+0.42 0.45 0.50 rg
+1 0 0 1 54 34.0 Tm
+(3D Governance Estate - Paper Two: Architecture \(3D.Foundation\)   |   Page 8 of 27) Tj
+ET
+endstream
+endobj
+22 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 23 0 R >>
+endobj
+23 0 obj
+<< /Length 5663 >>
+stream
+BT
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 738.0 Tm
+(                                     Rejected Without State Commit  ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 718.0 Tm
+(    Non-Bypassable Chokepoint                                         ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 698.0 Tm
+(                                  ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 678.0 Tm
+(                                    ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 658.0 Tm
+(  \(Attested & Authority-Verified Flow\)) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 638.0 Tm
+([Downstream State & Paper Three Settlement]) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 618.0 Tm
+(Self-Contained Scope: Shows boundary isolation, routing every governed transition through a) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 604.0 Tm
+(non-bypassable chokepoint, and blocking unmediated or bypass paths before state commitment.) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 581.0 Tm
+(Visibility Lens Checkpoint - Macro-Topology & Non-Bypassable Chokepoint) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 560.0 Tm
+(Visible vs. Withheld: Exposes boundary crossings, isolation walls, live authority enforcement outcomes,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 546.0 Tm
+(and blocked bypass attempts while withholding internal application logic, model weights, and Rule 26A) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 532.0 Tm
+(implementation details.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 512.0 Tm
+(Observation & Verification: Authorized oversight, legal, assurance, and audit functions read boundary and) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 498.0 Tm
+(attestation records; structural gates test live authority validity, proof, and boundary rules before) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 484.0 Tm
+(downstream state commits.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 464.0 Tm
+(Accountability & Intervention Shift: Responsibility no longer rests on guessing or reconstructing after a) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 450.0 Tm
+(failure; any transition crossing a governed boundary must clear live authority and structural checks) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 436.0 Tm
+(first, enabling runtime intervention before state mutates.) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 413.0 Tm
+(PART 2 OF 5: THE INTERCEPTION LAYER & THE OBSERVATIONAL LAYER \(AUTHORITY, CARTOGRAPHY &) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 398.0 Tm
+(ATTRIBUTION\)) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 377.0 Tm
+(Why This Matters \(Signal Isolation Bridge - Section IV\): A boundary gate cannot verify authority or) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 363.0 Tm
+(invariants if concurrent agent traffic arrives as unindexed, colliding event noise. Section IV specifies) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 349.0 Tm
+(how the Synaptic Capture Layer and Synaptic Delivery Conduit stabilize and isolate boundary signals) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 335.0 Tm
+(before downstream evaluation reads them.) Tj
+/F2 13 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 308.0 Tm
+(SECTION IV - FROM TELEMETRY NOISE TO CAUSAL CLARITY \(THE INTERCEPTION LAYER\)) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 285.0 Tm
+(Collecting more logs or watching raw event streams does not create causal clarity or verifiable evidence.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 271.0 Tm
+(When many autonomous agents or services act concurrently across boundaries, events arrive out of order,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 257.0 Tm
+(carry conflicting state, delegation, or timing assumptions, and collide before any shared record settles.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 243.0 Tm
+(High log volume merely accumulates unindexed event noise while leaving the cause of a state conflict-or) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 229.0 Tm
+(whether an action had live authority-unclear.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 209.0 Tm
+(A governance architecture still requires a method for converting boundary variance into structured) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 195.0 Tm
+(signals suitable for authority evaluation and verification. In this specification, a boundary) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 181.0 Tm
+(interception component that intercepts discontinuous, uncoordinated state transitions and locks them onto) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 167.0 Tm
+(a steady reference before downstream components read them is defined as the Synaptic Capture Layer.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 153.0 Tm
+(Explicit Naming Justification - Synaptic Capture Layer: Regulators, general counsel, and auditors should) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 139.0 Tm
+(read "synaptic" in one narrow architectural sense only: a signal-conditioning junction across a) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 125.0 Tm
+(structural boundary where discontinuous, unsynchronized boundary impulses are caught and locked onto a) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 111.0 Tm
+(steady reference descriptor before downstream evaluation. There is zero biological, neurological,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 97.0 Tm
+(brain-inspired, or cognitive claim implied here. We use structural junction terminology rather than) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 83.0 Tm
+(calling it a "log collector" or "event buffer" to stress that the boundary crosses an isolation gap and) Tj
+/F1 8.5 Tf
+0.42 0.45 0.50 rg
+1 0 0 1 54 34.0 Tm
+(3D Governance Estate - Paper Two: Architecture \(3D.Foundation\)   |   Page 9 of 27) Tj
+ET
+endstream
+endobj
+24 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 25 0 R >>
+endobj
+25 0 obj
+<< /Length 4326 >>
+stream
+BT
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 738.0 Tm
+(conditions raw variance onto a steady reference before verification-while remaining open to) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 724.0 Tm
+(plain-language equivalents \(such as "Boundary Signal Conditioning & Capture Stage"\) in regulatory or) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 710.0 Tm
+(legal filings.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 690.0 Tm
+(Once captured signals are bound into structured descriptors, they require an isolated transport path to) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 676.0 Tm
+(cross boundaries without signal loss or state leakage into adjacent execution traffic. A dedicated) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 662.0 Tm
+(transport path specified to carry those descriptors across boundaries without colliding with active) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 648.0 Tm
+(workflows or leaking internal state is defined as the Synaptic Delivery Conduit. Explicit Naming) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 634.0 Tm
+(Justification - Synaptic Delivery Conduit: The term "conduit" designates a dedicated, isolated) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 620.0 Tm
+(boundary-crossing channel whose structural invariant is non-interference with live operational payloads) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 606.0 Tm
+(and zero cross-channel state leakage-distinct from shared message buses or general-purpose telemetry) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 592.0 Tm
+(queues that mix control and execution traffic. Again, no biological or neural metaphor is intended; in) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 578.0 Tm
+(legal or compliance contexts, it functions as an isolated boundary-telemetry transport channel.) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 555.0 Tm
+(Inline Diagram 3: The Interception Layer) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 534.0 Tm
+([Uncoordinated / Conflicting Boundary Signals]) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 514.0 Tm
+( ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 494.0 Tm
+( ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 474.0 Tm
+(                                 ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 454.0 Tm
+(  Synaptic Capture Layer  ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 434.0 Tm
+(  \(Boundary Capture & Steady  ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 414.0 Tm
+(  Reference Binding\)  ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 394.0 Tm
+(                                 ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 374.0 Tm
+( ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 354.0 Tm
+(  \(Structured Telemetry Descriptors\)) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 334.0 Tm
+(                                 ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 314.0 Tm
+(  Synaptic Delivery Conduit  ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 294.0 Tm
+(  \(Isolated Cross-Boundary Path  ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 274.0 Tm
+(  With Minimal Loss / Leakage\)  ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 254.0 Tm
+(                                 ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 234.0 Tm
+( ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 214.0 Tm
+( ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 194.0 Tm
+([Downstream Authority, Attribution & Verification]) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 174.0 Tm
+(Self-Contained Scope: Shows boundary signal capture, steady reference binding, and isolated transport) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 160.0 Tm
+(into downstream authority evaluation, attribution, and verification.) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 137.0 Tm
+(Visibility Lens Checkpoint - The Interception Layer) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 116.0 Tm
+(Visible vs. Withheld: Exposes boundary signal variance and transport integrity while withholding internal) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 102.0 Tm
+(capture mechanics, queue structures, and Rule 26A thresholds.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 82.0 Tm
+(Observation & Verification: Authorized evaluators inspect transport records; boundary checks test whether) Tj
+/F1 8.5 Tf
+0.42 0.45 0.50 rg
+1 0 0 1 54 34.0 Tm
+(3D Governance Estate - Paper Two: Architecture \(3D.Foundation\)   |   Page 10 of 27) Tj
+ET
+endstream
+endobj
+26 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 27 0 R >>
+endobj
+27 0 obj
+<< /Length 5985 >>
+stream
+BT
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 738.0 Tm
+(captured descriptors cross the isolated conduit without state leakage.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 718.0 Tm
+(Accountability Shift: Separates boundary signal disorder from downstream logic or authority errors so) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 704.0 Tm
+(uncoordinated event noise cannot mask what occurred or spoof provenance.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 684.0 Tm
+(Why This Matters \(Authority & Provenance Bridge - Section V\): Clean boundary signals still leave two) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 670.0 Tm
+(decisive questions: where did the transition occur, and did the actor hold valid, non-revoked authority) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 656.0 Tm
+(at that exact moment? Section V pairs Cartography \(runtime coordinates\) with Structural Attribution) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 642.0 Tm
+(\(delegation lineage and live authority validity\) to establish Governable Visibility prior to gating.) Tj
+/F2 13 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 615.0 Tm
+(SECTION V - RUNTIME AUTHORITY VALIDITY, CARTOGRAPHY & STRUCTURAL ATTRIBUTION) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 592.0 Tm
+(Across enterprise governance, legal, assurance, audit, and runtime security discussions, the decisive) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 578.0 Tm
+(question for autonomous systems is no longer simply "Can we observe the system?"-it is: Did the acting) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 564.0 Tm
+(principal or agent hold valid, non-revoked, in-scope authority at the exact runtime boundary and moment) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 550.0 Tm
+(of execution, and can we prove it with verifiable evidence?) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 527.0 Tm
+(Runtime Authority as a First-Class Architectural Primitive) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 506.0 Tm
+(In distributed and autonomous environments, authority is not a static label assigned once at onboarding.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 492.0 Tm
+(Authority flows through delegation chains, time-bounded or state-bounded scopes, principal-to-agent or) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 478.0 Tm
+(agent-to-agent handoffs, and revocation or suspension events that can occur while a workflow is already) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 464.0 Tm
+(in flight. Elevating Runtime Authority Validity to a first-class architectural requirement means every) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 450.0 Tm
+(candidate boundary transition must resolve five authority questions prior to state commitment:) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 430.0 Tm
+(Co-Primacy of Runtime Authority With Governable Visibility: For legal, regulatory, compliance, and risk) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 416.0 Tm
+(leaders, Runtime Authority Validity stands on equal footing with Governable Visibility: seeing an action) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 402.0 Tm
+(clearly without proving live, non-revoked, in-scope authority at the instant of commitment still leaves) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 388.0 Tm
+(institutional liability and regulatory exposure unresolved.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 369.0 Tm
+(1. Principal & Delegation Lineage: Who originated the authority, and through what verifiable delegation) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 355.0 Tm
+(chain did it reach the executing actor?) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 336.0 Tm
+(2. Scope & Boundary Fit: Does the delegated authority cover this specific action, resource, state domain,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 322.0 Tm
+(and boundary crossing-not merely a broad or adjacent capability?) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 303.0 Tm
+(3. Temporal & State Validity \(Liveness\): Is the authority currently active at evaluation time, or has it) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 289.0 Tm
+(expired, been superseded, or become invalid due to a state precondition?) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 270.0 Tm
+(4. Revocation & Intervention Status: Has an upstream revocation, suspension or termination directive,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 256.0 Tm
+(policy hold, or runtime intervention invalidated this authority prior to commitment?) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 237.0 Tm
+(5. Evidentiary Proof Binding: Can the system produce a tamper-evident record linking the evaluated) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 223.0 Tm
+(authority state to the specific transition before state mutates?) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 203.0 Tm
+(Why Capability and Logging Are Not Authority: A component may possess technical capability \(network) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 189.0 Tm
+(access, credentials, or tool bindings\) to invoke an operation without holding valid, live authority for) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 175.0 Tm
+(that exact boundary transition at that moment. Likewise, writing a log entry after an action executes) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 161.0 Tm
+(records an event; it does not prove that authority was valid when the boundary was crossed or prevent) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 147.0 Tm
+(execution when authority was revoked or out of scope.) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 124.0 Tm
+(Cartography & Structural Attribution) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 103.0 Tm
+(Knowing that a signal crossed a boundary does not tell you where the action happened across a distributed) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 89.0 Tm
+(system. In multi-agent workflows spanning services, regions, and execution paths, events can lose their) Tj
+/F1 8.5 Tf
+0.42 0.45 0.50 rg
+1 0 0 1 54 34.0 Tm
+(3D Governance Estate - Paper Two: Architecture \(3D.Foundation\)   |   Page 11 of 27) Tj
+ET
+endstream
+endobj
+28 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 29 0 R >>
+endobj
+29 0 obj
+<< /Length 5786 >>
+stream
+BT
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 738.0 Tm
+(place in the topology or appear detached from the state context in which they occurred.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 718.0 Tm
+(Preserving runtime execution coordinates and topological context across distributed paths is defined as) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 704.0 Tm
+(Cartography. It does not refer to visual diagrams, dashboards, or network maps-it assigns runtime) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 690.0 Tm
+(execution coordinates across topology, state, and authority boundaries so candidate transitions remain) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 676.0 Tm
+(anchored to where they occur.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 656.0 Tm
+(Location alone still leaves a gap for governance, audit, assurance, legal, and standards review. Knowing) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 642.0 Tm
+(where a transition occurred does not prove who acted, under what authority or delegation chain, whether) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 628.0 Tm
+(that authority remained live and unrevoked, or why the action was valid at that moment.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 608.0 Tm
+(Binding causal lineage, provenance, delegation scope, and live authority validity to execution) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 594.0 Tm
+(events-independent of raw capability-is defined as Structural Attribution. By tying who acted, under what) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 580.0 Tm
+(delegation and authority validity, and along what causal chain to each event, Structural Attribution is) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 566.0 Tm
+(designed to provide evaluators with verifiable authority and lineage evidence rather than post-incident) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 552.0 Tm
+(reconstruction.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 532.0 Tm
+(Why Cartography and Structural Attribution Are Independent Primitives: Neither primitive can be derived) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 518.0 Tm
+(from the other because location validity and authority validity fail independently. An action can carry) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 504.0 Tm
+(valid, live delegated authority while executing in the wrong topological or state locus \(valid authority,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 490.0 Tm
+(wrong boundary\), or execute at the exact expected locus under an expired, revoked, un-delegated, or) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 476.0 Tm
+(out-of-scope authority \(right boundary, invalid authority\); binding both independently is therefore) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 462.0 Tm
+(required before verification.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 442.0 Tm
+(Attribution alone is still not the same thing as proof that a boundary check passed. Recording who held) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 428.0 Tm
+(authority, how delegation lineage connects, and whether authority was valid is Structural Attribution;) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 414.0 Tm
+(testing through an independent boundary check that an action satisfies required authority, delegation,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 400.0 Tm
+(and state invariants before taking effect is Structural Attestation. Together, Cartography and Structural) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 386.0 Tm
+(Attribution establish Governable Visibility as a structural property of the runtime state-where execution) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 372.0 Tm
+(coordinates, delegation lineage, and authority validity are bound prior to gating-distinct from) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 358.0 Tm
+(downstream assurance outcomes and Paper Three's institutional settlement.) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 335.0 Tm
+(Primitive Necessity Summary \(Structural Ambiguity Reopened If Removed\)) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 311.0 Tm
+([Architectural Primitive | Failure Mode Reopened If Removed]) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 291.0 Tm
+(* Cartography - Location Ambiguity: Transitions detach from execution locus and topological state) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 277.0 Tm
+(context; valid authority can execute at the wrong boundary.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 258.0 Tm
+(* Structural Attribution - Authority & Lineage Ambiguity: Boundary crossings lose principal provenance,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 244.0 Tm
+(delegation scope, and causal chain linkage.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 225.0 Tm
+(* Runtime Authority Validity - Liveness & Revocation Ambiguity: Static entry credentials replay after) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 211.0 Tm
+(mid-flight revocation, expiration, or policy hold.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 192.0 Tm
+(* Structural Attestation - Proof Ambiguity: Claims of invariant compliance lack tamper-evident) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 178.0 Tm
+(pre-commitment verification evidence.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 159.0 Tm
+(* Clearinghouse Membrane - Enforcement Ambiguity: Boundary evaluation collapses back into post-hoc) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 145.0 Tm
+(logging after downstream state has already mutated.) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 122.0 Tm
+(Inline Diagram 4: The Observational Layer) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 101.0 Tm
+([Captured & Transported Boundary Signals]) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 81.0 Tm
+( ) Tj
+/F1 8.5 Tf
+0.42 0.45 0.50 rg
+1 0 0 1 54 34.0 Tm
+(3D Governance Estate - Paper Two: Architecture \(3D.Foundation\)   |   Page 12 of 27) Tj
+ET
+endstream
+endobj
+30 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 31 0 R >>
+endobj
+31 0 obj
+<< /Length 4339 >>
+stream
+BT
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 738.0 Tm
+(                                         ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 718.0 Tm
+(   ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 698.0 Tm
+(                                                               ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 678.0 Tm
+(  Cartography     Structural Attribution  ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 658.0 Tm
+(  \(Multidimensional Locus &     \(Causal Lineage, Delegation, ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 638.0 Tm
+(  Topological Context\)     Revocation & Auth Validity\) ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 618.0 Tm
+(                                                               ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 598.0 Tm
+(   ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 578.0 Tm
+(                                         ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 558.0 Tm
+( ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 538.0 Tm
+(                                         ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 518.0 Tm
+(  Governable Visibility  ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 498.0 Tm
+(  \(Location + Authority Lineage Bound  ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 478.0 Tm
+(  for Pre-Commitment Attestation\)  ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 458.0 Tm
+(                                         ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 438.0 Tm
+(Self-Contained Scope: Shows Cartography and Structural Attribution \(including delegation lineage and live) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 424.0 Tm
+(authority validity\) combining into Governable Visibility prior to boundary verification and attestation.) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 401.0 Tm
+(Visibility Lens Checkpoint - Runtime Authority, Cartography & Structural Attribution) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 380.0 Tm
+(Visible vs. Withheld: Exposes runtime coordinates \(Cartography\), causal lineage, delegation scope, and) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 366.0 Tm
+(live authority/revocation status \(Structural Attribution\) while withholding internal indexing schemes,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 352.0 Tm
+(payloads, and Rule 26A details.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 332.0 Tm
+(Observation & Verification: Authorized governance, legal, compliance, assurance, and audit evaluators) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 318.0 Tm
+(review location, delegation, and authority chains; boundary layers test live authority validity and) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 304.0 Tm
+(invariants before state commits.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 284.0 Tm
+(Accountability Shift: Moves from post-incident reconstruction and assumed authority to verifiable linkage) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 270.0 Tm
+(between location, delegation lineage, live authority validity, intervention/revocation state, and) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 256.0 Tm
+(boundary clearance.) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 233.0 Tm
+(PART 3 OF 5: THE VERIFICATION BOUNDARY, RUNTIME INTERVENTION, ADVERSARIAL RESILIENCE &) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 218.0 Tm
+(VISIBILITY LENS) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 197.0 Tm
+(Why This Matters \(Pre-Commitment Enforcement Bridge - Section VI\): Visibility and attribution alone do) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 183.0 Tm
+(not halt an invalid action before state mutates. Section VI specifies the Clearinghouse Membrane-the) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 169.0 Tm
+(pre-commitment verification gate that resolves every transition into VERIFIED_COMPLIANT,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 155.0 Tm
+(VERIFIED_EXCEPTION \(five-stage containment\), or UNATTESTED_HALT as a non-destructive overlay over) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 141.0 Tm
+(existing infrastructure.) Tj
+/F2 13 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 114.0 Tm
+(SECTION VI - THE VERIFICATION BOUNDARY, RUNTIME INTERVENTION, STATE MODEL &) Tj
+/F2 13 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 97.0 Tm
+(OVERLAY) Tj
+/F1 8.5 Tf
+0.42 0.45 0.50 rg
+1 0 0 1 54 34.0 Tm
+(3D Governance Estate - Paper Two: Architecture \(3D.Foundation\)   |   Page 13 of 27) Tj
+ET
+endstream
+endobj
+32 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 33 0 R >>
+endobj
+33 0 obj
+<< /Length 6569 >>
+stream
+BT
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 738.0 Tm
+(Knowing where a transition happened, how delegation lineage connects, and whether authority was claimed) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 724.0 Tm
+(still leaves one decisive question before state changes take effect: did the candidate transition pass an) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 710.0 Tm
+(independent boundary check proving live authority, delegation scope, and state invariants? If an) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 696.0 Tm
+(unverified, stale-authority, or revoked transition can enter downstream systems first and get reviewed) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 682.0 Tm
+(later, governance remains reactive and evidence arrives after the fact.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 662.0 Tm
+(Why Pre-Commitment Gating Cannot Be Folded Into Transport or Logging: Transport conduits move telemetry) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 648.0 Tm
+(descriptors cleanly across boundaries, and logging records what happened after the fact, but neither) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 634.0 Tm
+(stops a candidate action from mutating downstream state or enforces mid-flight revocation before) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 620.0 Tm
+(commitment. Keeping verification as a distinct pre-commitment gate ensures that live authority validity,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 606.0 Tm
+(confidence, delegation bounds, and state invariants are tested and attested before downstream systems) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 592.0 Tm
+(accept the transition-enabling real-time runtime intervention and keeping runtime enforcement separate) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 578.0 Tm
+(from Paper Three's institutional settlement rules.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 558.0 Tm
+(An objective verification boundary specified to check live authority validity, incoming confidence,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 544.0 Tm
+(delegation invariants, and state invariants before higher-order execution commits is defined as the) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 530.0 Tm
+(Clearinghouse Membrane. Here, "membrane" denotes a selective boundary surface that admits only) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 516.0 Tm
+(transitions passing required checks while halting or intervening on unattested ones, and "clearinghouse") Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 502.0 Tm
+(denotes pre-commitment verification resolution prior to state commitment-distinct from Paper Three's) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 488.0 Tm
+(post-verification institutional settlement and finality mechanics.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 468.0 Tm
+(Every candidate boundary transition evaluated at the gate resolves into one of three explicit operational) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 454.0 Tm
+(governance states:) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 435.0 Tm
+(1. VERIFIED_COMPLIANT: Identity continuity, delegation chain integrity, live non-revoked authority,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 421.0 Tm
+(lineage, and required boundary invariants hold at the time of evaluation. The transition clears the gate) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 407.0 Tm
+(with an attached pre-commitment attestation record.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 388.0 Tm
+(2. VERIFIED_EXCEPTION: A boundary check detects bounded variance, degraded confidence, or a) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 374.0 Tm
+(policy-governed exception condition that does not warrant silent failure or bypass but cannot pass as) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 360.0 Tm
+(routine compliance. Rather than bypassing governance or relying on unverified trust, the transition) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 346.0 Tm
+(enters a controlled five-stage exception and intervention path:) Tj
+/F1 9.5 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 66 328.0 Tm
+(- Stage 1 - Boundary Detection, Intervention Hold & Quarantine: Intercepts and holds the candidate) Tj
+/F1 9.5 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 66 315.0 Tm
+(transition at the boundary before downstream state commits.) Tj
+/F1 9.5 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 66 298.0 Tm
+(- Stage 2 - Confidence, Delegation & Authority Scoping: Evaluates the exact authority, delegation, or) Tj
+/F1 9.5 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 66 285.0 Tm
+(confidence boundary between required invariants and observed runtime context.) Tj
+/F1 9.5 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 66 268.0 Tm
+(- Stage 3 - Explicit Metadata, Authority & Disclaimer Binding: Attaches bounded exception context,) Tj
+/F1 9.5 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 66 255.0 Tm
+(authority posture, and confidence evidence directly to the transition record.) Tj
+/F1 9.5 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 66 238.0 Tm
+(- Stage 4 - Deterministically Scoped Routing, Revocation or Policy/Human Review: Routes the transition only) Tj
+/F1 9.5 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 66 225.0 Tm
+(along pre-authorized containment, revocation, or review paths without widening authority or permissions.) Tj
+/F1 9.5 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 66 208.0 Tm
+(- Stage 5 - Auditable Closure, Revocation or Escalation With Evidence: Records final disposition and) Tj
+/F1 9.5 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 66 195.0 Tm
+(evidentiary proof \(approved under bounded scope, revoked/intervened, or escalated\) before any downstream) Tj
+/F1 9.5 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 66 182.0 Tm
+(release.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 164.0 Tm
+(3. UNATTESTED_HALT: Required proof, live authority validity, delegation bounds, or boundary invariants) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 150.0 Tm
+(fail, are revoked, or cannot be verified. The gate halts state progression at the boundary and records an) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 136.0 Tm
+(attestation-failure / halt artifact rather than allowing unattested execution to proceed.) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 113.0 Tm
+(Adoption Design Principle \(Deliberate Resistance Reduction\)) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 92.0 Tm
+(A governance architecture that requires wholesale replacement of existing infrastructure faces a) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 78.0 Tm
+(significant adoption barrier irrespective of technical merit. Accordingly, this architecture is) Tj
+/F1 8.5 Tf
+0.42 0.45 0.50 rg
+1 0 0 1 54 34.0 Tm
+(3D Governance Estate - Paper Two: Architecture \(3D.Foundation\)   |   Page 14 of 27) Tj
+ET
+endstream
+endobj
+34 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 35 0 R >>
+endobj
+35 0 obj
+<< /Length 6642 >>
+stream
+BT
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 738.0 Tm
+(intentionally designed as a non-destructive boundary overlay capable of attaching to existing identity,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 724.0 Tm
+(workflow, observability, and operational systems at governed boundaries. The objective is not) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 710.0 Tm
+(reconstruction of the enterprise stack, but incremental insertion of verifiable authority, evidence, and) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 696.0 Tm
+(intervention controls where consequential state transitions occur-so leaders can test a real boundary) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 682.0 Tm
+(without triggering wholesale replacement of core infrastructure.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 662.0 Tm
+(Adopting boundary verification and runtime authority enforcement cannot depend on replacing existing) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 648.0 Tm
+(cloud platforms, identity providers, message buses, or enterprise workflows. The specification defines an) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 634.0 Tm
+(additive control surface placed across existing execution boundaries without rewriting upstream) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 620.0 Tm
+(applications or replacing core infrastructure \(Non-Destructive Overlay\). Upstream systems continue) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 606.0 Tm
+(emitting events as they already do; boundary interception, location and authority attribution, live) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 592.0 Tm
+(revocation/authority checks, and pre-commitment attestation sit at the crossing points so organizations) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 578.0 Tm
+(can adopt verification incrementally-starting at high-consequence boundaries or controlled pilots rather) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 564.0 Tm
+(than across an entire estate at once-without wholesale replacement of core infrastructure.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 544.0 Tm
+(Explicit Architectural Cost Categories \(Engineering Trade-Offs\): Inserting pre-commitment boundary) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 530.0 Tm
+(verification introduces five explicit operational cost categories that engineering teams must budget and) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 516.0 Tm
+(benchmark locally \(numeric thresholds withheld under Rule 26A\): \(1\) boundary capture and) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 502.0 Tm
+(signal-conditioning overhead at the Synaptic Capture Layer; \(2\) isolated transport and serialization) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 488.0 Tm
+(overhead across the Synaptic Delivery Conduit; \(3\) live authority, delegation, and revocation lookup) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 474.0 Tm
+(latency at evaluation time; \(4\) pre-commitment invariant evaluation and attestation-signing overhead at) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 460.0 Tm
+(the Clearinghouse Membrane; and \(5\) control-plane, key-custody, and closed-routing topology maintenance) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 446.0 Tm
+(complexity.) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 423.0 Tm
+(Adversarial Self-Challenge: How Could This Architecture Fail or Be Subverted?) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 402.0 Tm
+(Governance without evidence of failure modes and challenge paths risks becoming documentation of trust.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 388.0 Tm
+(To make the architecture defensible before technical, assurance, audit, legal, and regulatory evaluators,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 374.0 Tm
+(the table below directly examines how operators or adversaries could attempt to subvert or bypass the) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 360.0 Tm
+(design and what structural controls counter each attack vector:) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 337.0 Tm
+([Adversarial / Failure Vector | How Subversion or Failure Could Occur | Structural) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 322.0 Tm
+(Countermeasure & Residual Blind Spot]) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 302.0 Tm
+(* 1. Boundary Bypass / Shadow Execution - An agent or service invokes a downstream endpoint or side) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 288.0 Tm
+(channel outside the governed boundary chokepoint. - Boundary isolation wall + Non-Bypassable Chokepoint) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 274.0 Tm
+(rejects unmediated transitions without state commitment. Blind spot: misconfigured network/API routes) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 260.0 Tm
+(outside the architectural boundary require continuous perimeter/topology auditing.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 241.0 Tm
+(* 2. Stale or Revoked Authority Replay - A transition presents delegation credentials that were valid) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 227.0 Tm
+(earlier but expired, exceeded scope, or were revoked mid-flight. - Structural Attribution + Clearinghouse) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 213.0 Tm
+(Membrane check live authority validity and revocation state prior to commitment, resolving) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 199.0 Tm
+(revoked/invalid cases to UNATTESTED_HALT. Blind spot: revocation propagation latency across distributed) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 185.0 Tm
+(partitions must remain bounded.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 166.0 Tm
+(* 3. Forged or Unverified Attestation - An internal component or automated workflow issues nominal) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 152.0 Tm
+(VERIFIED_COMPLIANT/EXCEPTION without genuine invariant evaluation or reuses stale proof. - Attestation) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 138.0 Tm
+(requires bound location, causal lineage, and invariant evaluation before state release, paired with) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 124.0 Tm
+(auditable state records. Blind spot: compromised signing/attestation keys or weak policy rules require) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 110.0 Tm
+(key/policy governance.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 91.0 Tm
+(* 4. Telemetry Spoofing or Desync - Malicious or conflicting signals attempt to forge origin coordinates) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 77.0 Tm
+(or flood the capture layer to mask unauthorized actions. - Synaptic Capture Layer conditions boundary) Tj
+/F1 8.5 Tf
+0.42 0.45 0.50 rg
+1 0 0 1 54 34.0 Tm
+(3D Governance Estate - Paper Two: Architecture \(3D.Foundation\)   |   Page 15 of 27) Tj
+ET
+endstream
+endobj
+36 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 37 0 R >>
+endobj
+37 0 obj
+<< /Length 6309 >>
+stream
+BT
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 738.0 Tm
+(variance onto steady references over an isolated conduit, while Cartography and Structural Attribution) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 724.0 Tm
+(cross-check location and authority independently. Blind spot: upstream compromises before boundary) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 710.0 Tm
+(capture still require source/identity controls.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 691.0 Tm
+(* 5. Exception Path Abuse \(Over-Routing\) - Operators route risky transitions through VERIFIED_EXCEPTION) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 677.0 Tm
+(to obtain routine downstream execution under weak review. - Five-stage exception path enforces quarantine) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 663.0 Tm
+(hold, explicit authority/confidence scoping, metadata binding, scoped routing, and auditable) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 649.0 Tm
+(closure/escalation rather than silent pass-through. Blind spot: human/policy reviewers must resist) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 635.0 Tm
+(approving exceptions without substantive review.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 615.0 Tm
+(Trust-Anchor & Control-Plane Governance Boundary: The Clearinghouse Membrane governs runtime transition) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 601.0 Tm
+(evaluation rather than replacing organizational key management or root identity infrastructure.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 587.0 Tm
+(Protecting the gate itself requires externalized cryptographic key custody, strict separation of duties) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 573.0 Tm
+(between policy/revocation issuers and runtime gate operators, and out-of-band control-plane hardening so) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 559.0 Tm
+(compromised workflow actors cannot alter verification rules or mint valid attestation records.) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 536.0 Tm
+(When Not to Deploy: Minimum Preconditions & Non-Deployment Conditions) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 515.0 Tm
+(Credible governance engineering requires stating not only how an architecture works, but also when it) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 501.0 Tm
+(should not be deployed or when its structural assumptions fail:) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 478.0 Tm
+([Non-Deployment / Failure Condition | Why Assumptions Fail & Required Action]) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 458.0 Tm
+(* 1. Authority Cannot Be Reliably Established or Bound - If an environment lacks identifiable principals,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 444.0 Tm
+(verifiable delegation chains, or authoritative revocation/scope state, a gate cannot distinguish valid) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 430.0 Tm
+(from invalid authority without inventing trust. Do not claim authority proof where identity/delegation) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 416.0 Tm
+(provenance is absent.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 397.0 Tm
+(* 2. Boundary Routing Cannot Be Enforced \(Open Bypass Paths\) - If downstream state mutations can occur) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 383.0 Tm
+(through unmonitored side channels, direct database writes, or unrouted endpoints outside the boundary) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 369.0 Tm
+(wall, the Non-Bypassable Chokepoint is structurally incomplete. Close bypass paths before relying on) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 355.0 Tm
+(boundary gating.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 336.0 Tm
+(* 3. Severe Partition or Stale Revocation Propagation - If revocation or policy-hold signals experience) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 322.0 Tm
+(unbounded delay across partitioned nodes while high-consequence state transitions continue committing,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 308.0 Tm
+(stale authority can execute. Enforce fail-closed / UNATTESTED_HALT behavior or pause transitions until) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 294.0 Tm
+(revocation state is current.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 275.0 Tm
+(* 4. Premature Claim of Unvalidated Global Production Scale - Staging and sandbox checks do not) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 261.0 Tm
+(substitute for organization-specific load, tail-latency, or regulatory validation. Do not deploy as a) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 247.0 Tm
+(pre-certified compliance or global-scale guarantee without local benchmarking and legal/governance) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 233.0 Tm
+(review.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 213.0 Tm
+(Three-Tier Failure Disposition Hierarchy: For systems engineers evaluating runtime behavior under fault) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 199.0 Tm
+(conditions, failures stratify into three deterministic tiers: \(Tier 1 - Graceful Bounded Containment\):) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 185.0 Tm
+(bounded signal variance or degraded confidence within policy limits resolves to VERIFIED_EXCEPTION,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 171.0 Tm
+(quarantining the transition for five-stage scoped review without crashing upstream workflows; \(Tier 2 -) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 157.0 Tm
+(Fail-Closed Pre-Commitment Stop\): expired, revoked, out-of-scope, or unattested transitions resolve) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 143.0 Tm
+(deterministically to UNATTESTED_HALT before downstream state mutates; and \(Tier 3 - Precondition /) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 129.0 Tm
+(Assumption Violation\): open bypass paths, unbounded revocation partition lag, or compromised root key) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 115.0 Tm
+(custody violate architectural preconditions and require halting reliance on boundary guarantees until) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 101.0 Tm
+(closed.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 81.0 Tm
+(Architecture Rejection Criteria \(What Would Falsify or Disqualify This Design\): This architecture should) Tj
+/F1 8.5 Tf
+0.42 0.45 0.50 rg
+1 0 0 1 54 34.0 Tm
+(3D Governance Estate - Paper Two: Architecture \(3D.Foundation\)   |   Page 16 of 27) Tj
+ET
+endstream
+endobj
+38 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 39 0 R >>
+endobj
+39 0 obj
+<< /Length 5143 >>
+stream
+BT
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 738.0 Tm
+(be rejected or redesigned for a target environment if local empirical benchmarking demonstrates any of) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 724.0 Tm
+(three conditions: \(1\) unmediated side-channel paths routinely commit downstream state despite closed) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 710.0 Tm
+(boundary routing rules; \(2\) live revocation and authority checks cannot propagate within bounded) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 696.0 Tm
+(operational windows without inducing unacceptable tail latency or false-halt rates on valid traffic; or) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 682.0 Tm
+(\(3\) pre-commitment gating overhead exceeds the coordination-tax and risk-exposure savings gained by) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 668.0 Tm
+(eliminating post-hoc reconciliation and unauthorized execution.) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 645.0 Tm
+(Inline Diagram 5: The Non-Destructive Overlay & State-Transition Gate) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 624.0 Tm
+([Existing Enterprise Workflows, APIs, Agents & Identity Providers]) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 604.0 Tm
+(  \(Non-Destructive Attachment Over Existing Stack\)) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 584.0 Tm
+( ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 564.0 Tm
+(                                                                   ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 544.0 Tm
+(  Non-Destructive Overlay: Clearinghouse Membrane \(Boundary Gate\)  ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 524.0 Tm
+(  Checks: Live Authority * Delegation * Confidence * Invariants  ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 504.0 Tm
+(                                                                   ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 484.0 Tm
+(     ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 464.0 Tm
+(     ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 444.0 Tm
+(                                                               ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 424.0 Tm
+( VERIFIED_COMPLIANT    VERIFIED_EXCEPTION     UNATTESTED_HALT  ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 404.0 Tm
+(  \(Cleared With     \(5-Stage Bounded     \(Blocked &  ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 384.0 Tm
+(  Attestation\)     Exception/Hold\)     Halted Pre-Commit\) ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 364.0 Tm
+(                                                               ) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 344.0 Tm
+(Self-Contained Scope: Shows non-destructive integration over existing systems, live authority/invariant) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 330.0 Tm
+(checking, and deterministic routing into VERIFIED_COMPLIANT, VERIFIED_EXCEPTION, and UNATTESTED_HALT) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 316.0 Tm
+(states.) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 293.0 Tm
+(Visibility Lens Checkpoint - Verification Boundary, Intervention & Non-Destructive Overlay) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 272.0 Tm
+(Visible vs. Withheld: Exposes live authority verification results, pre-commitment transition states) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 258.0 Tm
+(\(VERIFIED_COMPLIANT, VERIFIED_EXCEPTION, UNATTESTED_HALT\), and exception/halt evidence while withholding) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 244.0 Tm
+(internal scoring weights, numerical thresholds, cryptographic internals, and Rule 26A routing logic.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 224.0 Tm
+(Observation & Verification: Authorized reviewers inspect clearance, revocation/intervention, and) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 210.0 Tm
+(exception trails; the Clearinghouse Membrane and audit checks test that no state commits without valid) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 196.0 Tm
+(authority and an accompanying attestation or bounded exception record.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 176.0 Tm
+(Accountability Shift: Moves from after-the-fact incident blame and documentation of trust to verifiable) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 162.0 Tm
+(pre-commitment gating and runtime intervention, where every permitted action carries proof of live) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 148.0 Tm
+(authority and boundary clearance.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 128.0 Tm
+(Why This Matters \(Institutional Synthesis & Handoff Bridge - Section VII\): Section VII consolidates what) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 114.0 Tm
+(becomes visible versus withheld under Rule 26A, outlines an initial single-boundary pilot path without) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 100.0 Tm
+(replacing core systems, walks through an end-to-end mid-flight revocation scenario, and defines the exact) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 86.0 Tm
+(handoff to Paper Three's institutional settlement and liability framework.) Tj
+/F1 8.5 Tf
+0.42 0.45 0.50 rg
+1 0 0 1 54 34.0 Tm
+(3D Governance Estate - Paper Two: Architecture \(3D.Foundation\)   |   Page 17 of 27) Tj
+ET
+endstream
+endobj
+40 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 41 0 R >>
+endobj
+41 0 obj
+<< /Length 5800 >>
+stream
+BT
+/F2 13 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 738.0 Tm
+(SECTION VII - VISIBILITY LENS EVALUATION, STAKEHOLDER ALIGNMENT & HANDOFF TO) Tj
+/F2 13 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 721.0 Tm
+(PAPER THREE) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 698.0 Tm
+(Taken together, the Interception Layer, Observational Layer, and Verification Boundary specify a complete) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 684.0 Tm
+(governance architecture-binding runtime authority validity, governable visibility, structural) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 670.0 Tm
+(attribution, structural attestation, and pre-commitment boundary verification-to answer the core question) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 656.0 Tm
+(posed at the end of Paper One: how to move from recognizing visibility gaps to enforcing) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 642.0 Tm
+(authority-verified, evidence-backed, boundary-checked execution without replacing existing enterprise) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 628.0 Tm
+(systems.) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 605.0 Tm
+(Consolidated Visibility Lens Evaluation) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 581.0 Tm
+([Visibility Lens Question | Architectural Answer in Paper Two]) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 561.0 Tm
+(* What becomes visible? - Boundary crossings, uncoordinated signal variance, structural coordinates) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 547.0 Tm
+(\(Cartography\), causal lineage, delegation scope, and live authority/revocation validity \(Structural) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 533.0 Tm
+(Attribution\), and pre-commitment verification states \(VERIFIED_COMPLIANT, VERIFIED_EXCEPTION,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 519.0 Tm
+(UNATTESTED_HALT\).) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 500.0 Tm
+(* What remains invisible? - Underlying application logic, model weights, sensitive payload contents) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 486.0 Tm
+(failing clearance or privacy/boundary rules, and internal thresholds, constants, or implementation) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 472.0 Tm
+(mechanics withheld under Rule 26A.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 453.0 Tm
+(* Who can observe? - Authorized security, architecture, risk, audit, compliance, privacy/legal counsel,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 439.0 Tm
+(assurance, standards, and executive/board oversight nodes reading structured telemetry, authority chains,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 425.0 Tm
+(and boundary records.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 406.0 Tm
+(* Who can verify? - The Clearinghouse Membrane and boundary gates checking live authority, delegation) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 392.0 Tm
+(bounds, and state invariants prior to state commitment, alongside independent auditors and assurance) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 378.0 Tm
+(reviewers inspecting resulting attestation records.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 359.0 Tm
+(* What evidence becomes available? - Phase-locked telemetry descriptors, location-, delegation-, and) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 345.0 Tm
+(live-authority-bound attribution chains, five-stage exception and intervention trails, and deterministic) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 331.0 Tm
+(clearance or halt records.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 312.0 Tm
+(* How does visibility change accountability? - Accountability stops relying on post-hoc log) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 298.0 Tm
+(reconstruction or unverified trust; transitions require verifiable live authority and pre-commitment) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 284.0 Tm
+(boundary clearance before taking effect, producing continuous evidentiary records as workflows run.) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 261.0 Tm
+(Visibility vs. Authority, Initial Operational Adoption & Resistance Incentives) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 240.0 Tm
+(Visibility and Runtime Authority in Sequence: Rather than competing, governable visibility and runtime) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 226.0 Tm
+(authority form one chain-location coordinates, causal lineage, and delegation/revocation state establish) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 212.0 Tm
+(what is observable so pre-commitment verification can test live authority before state commits.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 192.0 Tm
+(Initial Operational Starting Point & Resistance Incentives: For compliance, risk, and governance leaders) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 178.0 Tm
+(asking where to begin without wholesale replacement of core infrastructure, the practical first step is) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 164.0 Tm
+(scoping a single high-consequence boundary in a non-destructive pilot to map delegation chains,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 150.0 Tm
+(revocation paths, and pre-commitment halt/exception rules. Because verifiable authority and evidence) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 136.0 Tm
+(reduce reliance on informal approvals and undocumented discretion, adoption can face resistance from) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 122.0 Tm
+(actors accustomed to looser discretion-making explicit accountability and clear exception paths part of) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 108.0 Tm
+(real-world rollout.) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 85.0 Tm
+(Illustrative Runtime Walkthrough: Delegated Authority, Mid-Flight Revocation, Halt &) Tj
+/F1 8.5 Tf
+0.42 0.45 0.50 rg
+1 0 0 1 54 34.0 Tm
+(3D Governance Estate - Paper Two: Architecture \(3D.Foundation\)   |   Page 18 of 27) Tj
+ET
+endstream
+endobj
+42 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 43 0 R >>
+endobj
+43 0 obj
+<< /Length 6189 >>
+stream
+BT
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 738.0 Tm
+(Intervention) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 717.0 Tm
+(To show how the layers work together in practice without exposing internal parameters or Rule 26A) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 703.0 Tm
+(mechanics, consider a routine enterprise procurement workflow in a controlled staging environment. An) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 689.0 Tm
+(authorized procurement lead delegates bounded vendor-onboarding authority to an autonomous workflow agent) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 675.0 Tm
+(for a single low-value supplier tier within a defined region. The agent prepares a state transition that) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 661.0 Tm
+(would register a new vendor record and issue an initial settlement instruction across an external) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 647.0 Tm
+(boundary.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 627.0 Tm
+(While the agent's multi-step task is already in flight, a compliance hold and revocation signal is issued) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 613.0 Tm
+(against that delegated authority chain because of an anomalous upstream risk alert. As the agent's) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 599.0 Tm
+(candidate transition approaches the boundary, the Synaptic Capture Layer conditions the boundary signal) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 585.0 Tm
+(onto a steady reference and moves telemetry descriptors across the Synaptic Delivery Conduit without) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 571.0 Tm
+(colliding with active traffic. Cartography records where the transition is occurring in the execution) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 557.0 Tm
+(topology, while Structural Attribution checks provenance, delegation scope, and live authority) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 543.0 Tm
+(validity-flagging that the delegated authority is no longer live.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 523.0 Tm
+(At the Clearinghouse Membrane, the candidate state transition is evaluated prior to commitment rather) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 509.0 Tm
+(than after the vendor record is written. Because live authority validity fails due to revocation, the) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 495.0 Tm
+(gate blocks routine progression and resolves the unattested transition to UNATTESTED_HALT, preventing) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 481.0 Tm
+(downstream state mutation while recording a halt artifact. Rather than silently dropping the event or) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 467.0 Tm
+(bypassing controls, runtime intervention holds the action at the boundary and routes the bound exception) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 453.0 Tm
+(record into the five-stage VERIFIED_EXCEPTION containment and review path for auditable closure or) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 439.0 Tm
+(escalation. What happens next once the organization must settle financial obligations, assign legal) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 425.0 Tm
+(liability, or satisfy regulatory reporting for the halted action is the subject of Paper Three.) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 402.0 Tm
+(What Remains for Paper Three) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 381.0 Tm
+(Paper Two specifies how runtime authority validity, localization, causal attribution, structural) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 367.0 Tm
+(attestation, and non-bypassable boundary checks fit together as a governance architecture and how) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 353.0 Tm
+(evaluators can scrutinize those properties without needing internal replication blueprints. Once) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 339.0 Tm
+(pre-commitment verification, runtime intervention, and continuous evidentiary records exist at runtime, a) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 325.0 Tm
+(new set of institutional questions opens: how organizations settle cross-domain obligations, assign legal) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 311.0 Tm
+(and institutional liability, align regulatory and standards oversight, and manage infrastructure and) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 297.0 Tm
+(economic trade-offs at scale.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 277.0 Tm
+(Those institutional, regulatory, economic, and settlement consequences-and the concrete governance,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 263.0 Tm
+(liability, and oversight frameworks they require-are scoped for Paper Three: Outcomes: Governance in the) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 249.0 Tm
+(Dimensional Era: Settlement, Institutional Accountability, and Governance in the Compute Era \(scheduled) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 235.0 Tm
+(January 8, 2027, canonical archive at 3D.Foundation\), establishing a clear contract for what Paper Three) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 221.0 Tm
+(must address rather than leaving open-ended expectations.) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 198.0 Tm
+(PART 4 OF 5: APPENDICES A & B - SANITIZED FORMALIZATION, METRICS & EVALUATION) Tj
+/F2 13 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 170.0 Tm
+(APPENDIX A - SANITIZED FORMALIZATION & METRIC LADDER) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 147.0 Tm
+(This appendix presents the structural relationships and metric concepts behind Paper Two in) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 133.0 Tm
+(publication-safe form under Rule 26A. It avoids internal implementation details, wire or hook layouts,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 119.0 Tm
+(tuning constants, and unverified facility counts, while keeping established information-theory baselines,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 105.0 Tm
+(architectural metric models, controlled staging/sandbox evaluations, and empirical validation visibly) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 91.0 Tm
+(separate.) Tj
+/F1 8.5 Tf
+0.42 0.45 0.50 rg
+1 0 0 1 54 34.0 Tm
+(3D Governance Estate - Paper Two: Architecture \(3D.Foundation\)   |   Page 19 of 27) Tj
+ET
+endstream
+endobj
+44 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 45 0 R >>
+endobj
+45 0 obj
+<< /Length 6404 >>
+stream
+BT
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 738.0 Tm
+(A.1 Four-Level Epistemic Separation & Formal Status) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 718.0 Tm
+(1. Architectural Specification \(Interfaces & Invariants\): Defines the structural boundaries,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 704.0 Tm
+(capture/conduit isolation, coordinate/delegation/live-authority bindings, and pre-commitment state) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 690.0 Tm
+(transitions \(VERIFIED_COMPLIANT, VERIFIED_EXCEPTION, UNATTESTED_HALT\) that implementations must satisfy.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 676.0 Tm
+(This is an architectural specification, not a finished commercial product guarantee.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 657.0 Tm
+(2. Architectural Reasoning & Axiomatic Baselines: Standard information-theoretic measures such as Shannon) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 643.0 Tm
+(entropy describe uncertainty across discrete state distributions without implying physical) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 629.0 Tm
+(thermodynamics. Architectural metric relationships express how boundary capture, location fidelity,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 615.0 Tm
+(authority binding, and verification checks interact across execution steps; where an analog compares) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 601.0 Tm
+(information flow or compute load to physical concepts, that comparison is strictly a modeling lens, not a) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 587.0 Tm
+(claim of physical law.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 568.0 Tm
+(3. Controlled Evaluation \(Staging, Sandbox & Canary Scope\): Pre-release checks exercised structural) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 554.0 Tm
+(invariants, authority/revocation paths, and edge cases inside controlled staging and sandbox environments) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 540.0 Tm
+(under bounded conditions rather than open global production. Bounded test results establish structural) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 526.0 Tm
+(feasibility under controlled conditions-not unmeasured global production scale.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 507.0 Tm
+(4. Empirical Validation \(Bounded Engineering Limits & Future Benchmarks\): Performance targets are stated) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 493.0 Tm
+(as bounded convergence toward ideal behavior under physical and engineering limits-never as absolute) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 479.0 Tm
+(guarantees or completed global-scale empirical proof. Broad multi-system production benchmarks remain) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 465.0 Tm
+(open work ahead of Paper Three. Accordingly, Paper Two establishes architectural necessity and) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 451.0 Tm
+(falsifiable boundary invariants rather than claiming completed global empirical proof.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 431.0 Tm
+(Conceptual Lineage & Related Foundations: The underlying runtime phenomena addressed here-stale) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 417.0 Tm
+(credentials, asynchronous revocation lag, out-of-order signals, and time-of-check to time-of-use \(TOCTOU\)) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 403.0 Tm
+(race windows-are well-established properties of concurrent and distributed systems. Paper Two builds) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 389.0 Tm
+(conceptually on capability-based authorization, reference-monitor mediation, runtime verification, and) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 375.0 Tm
+(distributed state-machine boundaries; its architectural contribution lies in unifying runtime) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 361.0 Tm
+(localization, delegation lineage, live authority validity, and pre-commitment boundary gating into a) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 347.0 Tm
+(single non-destructive governance overlay rather than claiming discovery of the underlying concurrency) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 333.0 Tm
+(dynamics.) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 310.0 Tm
+(A.2 Core Structural Mappings) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 289.0 Tm
+(Boundary State Variance & Capture: When autonomous components exchange state without shared lockstep,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 275.0 Tm
+(uncoordinated conflicts create variance across boundaries. A boundary capture step is specified to bind) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 261.0 Tm
+(raw state variance into structured telemetry descriptors referenced to a steady signal rather than) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 247.0 Tm
+(leaving raw collision noise unindexed.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 227.0 Tm
+(Isolated Transport: Structured telemetry is routed across an isolated path from capture to verification) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 213.0 Tm
+(so signal loss and cross-traffic leakage remain bounded near zero under tested staging loads.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 193.0 Tm
+(Runtime Authority, Boundary Verification & Governance States: Before a candidate transition commits state) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 179.0 Tm
+(across a boundary, checks evaluate live authority validity, delegation bounds, confidence, and required) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 165.0 Tm
+(invariants, resolving into VERIFIED_COMPLIANT, VERIFIED_EXCEPTION \(through the five-stage) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 151.0 Tm
+(exception/intervention path\), or UNATTESTED_HALT.) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 128.0 Tm
+(A.3 Seven-Step Metric Ladder \(M1 Through M7\) & Observable Proxies) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 107.0 Tm
+(To support empirical benchmarking without exposing proprietary weights or tuning constants under Rule) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 93.0 Tm
+(26A, each metric step pairs its architectural definition with observable measurement proxies that) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 79.0 Tm
+(external evaluators can instrument during testing. These metrics define instrumentation targets and) Tj
+/F1 8.5 Tf
+0.42 0.45 0.50 rg
+1 0 0 1 54 34.0 Tm
+(3D Governance Estate - Paper Two: Architecture \(3D.Foundation\)   |   Page 20 of 27) Tj
+ET
+endstream
+endobj
+46 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 47 0 R >>
+endobj
+47 0 obj
+<< /Length 6278 >>
+stream
+BT
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 738.0 Tm
+(controlled-evaluation relationships rather than claiming completed global production telemetry.) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 715.0 Tm
+([Metric Step | Publication-Safe Definition, Observable Proxy & Modeling Scope]) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 695.0 Tm
+(* M1 - Coordination Tax - Tracks the share of active compute spent on collisions, retries, conflict) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 681.0 Tm
+(reconciliation, and coordination overhead rather than forward progress. Observable proxy: ratio of) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 667.0 Tm
+(retry/reconciliation cycles to net committed state transitions.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 648.0 Tm
+(* M2 - Capture Ratio - Tracks how much boundary variance is captured into structured telemetry relative) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 634.0 Tm
+(to total boundary variance generated over a given window. Observable proxy: proportion of boundary) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 620.0 Tm
+(crossings producing bound telemetry descriptors versus unindexed crossings.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 601.0 Tm
+(* M3 - State Awareness Gain - Tracks how much structured telemetry, lineage/authority context, and state) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 587.0 Tm
+(context improve clarity relative to raw, unorganized event streams. Observable proxy: reduction in) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 573.0 Tm
+(unresolved causal-ordering, authority-lineage, and state-context ambiguities per unit of boundary) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 559.0 Tm
+(traffic.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 540.0 Tm
+(* M4 - Localization & Mapping Fidelity - Tracks how closely recorded state transitions match expected) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 526.0 Tm
+(structural coordinates across the system's state space, grouped into qualitative bands from low) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 512.0 Tm
+(visibility up to near-deterministic visibility. Observable proxy: coordinate-match audit rate between) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 498.0 Tm
+(recorded transition loci and verified execution topology.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 479.0 Tm
+(* M5 - Compute & Retry Reduction - Tracks modeled reductions in wasted work, retries, and redundant hops) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 465.0 Tm
+(as boundary capture, authority gating, and visibility improve. Because capture acts on variance exposed) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 451.0 Tm
+(by visibility and bounded coordination load, these factors interact multiplicatively rather than by) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 437.0 Tm
+(simple addition. Observable proxy: comparative compute-cycle and hop counts across ungated versus gated) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 423.0 Tm
+(runs.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 404.0 Tm
+(* M6 - Thermal & Power Relief - Tracks how lower compute and retry load can reduce heat and power draw) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 390.0 Tm
+(under specific hardware and workload conditions, subject to empirical measurement rather than assumed) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 376.0 Tm
+(savings. Observable proxy: normalized energy-per-committed-transition telemetry under controlled workload) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 362.0 Tm
+(profiles.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 343.0 Tm
+(* M7 - Bounded Causal Propagation & Multi-Branch Outcomes - Tracks how verification-backed visibility,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 329.0 Tm
+(live authority enforcement, and reduced friction can carry through across governance, audit, reliability,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 315.0 Tm
+(and infrastructure over defined time horizons, while keeping institutional settlement for Paper Three.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 301.0 Tm
+(Observable proxy: cross-boundary attestation continuity rates, stale-authority block rates, and) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 287.0 Tm
+(downstream audit/reconciliation exception rates across multi-hop runs. Scenario ranges remain conditional) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 273.0 Tm
+(modeling constructs until benchmarked empirically. Epistemic Scope Split \(Defensibility Boundary\): M7) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 259.0 Tm
+(separates \(a\) directly measurable near-boundary continuity metrics \(cross-boundary attestation) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 245.0 Tm
+(continuity, stale-authority block rate, and pre-commitment halt rate across multi-hop runs\) from \(b\)) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 231.0 Tm
+(conditional downstream modeling horizons \(audit and reconciliation friction reduction\). M7 evaluates) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 217.0 Tm
+(continuity of verifiable boundary state-not unmeasured macro-economic or Paper Three settlement outcomes.) Tj
+/F2 13 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 190.0 Tm
+(APPENDIX B - SANITIZED ADVERSARIAL & STAGE EVALUATION SUMMARY) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 167.0 Tm
+(Before external release, the architecture underwent weakness-seeking internal checks and controlled) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 153.0 Tm
+(staging/sandbox evaluations designed to test where structural assumptions hold and where edge cases,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 139.0 Tm
+(authority/revocation timing issues, or empirical gaps remain. Under Rule 26A, internal thresholds, exact) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 125.0 Tm
+(failure scenarios, trace identifiers, test counts, and defensive workarounds are withheld. To keep) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 111.0 Tm
+(evidence claims honest and disciplined, controlled-evaluation findings are reported as bounded) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 97.0 Tm
+(architectural checks rather than overstated production guarantees.) Tj
+/F1 8.5 Tf
+0.42 0.45 0.50 rg
+1 0 0 1 54 34.0 Tm
+(3D Governance Estate - Paper Two: Architecture \(3D.Foundation\)   |   Page 21 of 27) Tj
+ET
+endstream
+endobj
+48 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 49 0 R >>
+endobj
+49 0 obj
+<< /Length 5682 >>
+stream
+BT
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 738.0 Tm
+(B.1 What Controlled Evaluation Tested) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 718.0 Tm
+(* Alternative & Minimal Fit: Compared pre-commitment boundary verification, live authority checking, and) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 704.0 Tm
+(structural attribution against post-hoc logging, observability alone, and static entry checks, separating) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 690.0 Tm
+(core structural invariants from optional extensions.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 671.0 Tm
+(* Authority, Localization, Attribution, Attestation & Gating: Checked how location context, delegation) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 657.0 Tm
+(lineage, live authority/revocation checks, pre-commitment boundary gating, runtime intervention, and the) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 643.0 Tm
+(five-stage exception flow behave when signals conflict, authority changes mid-flight, or events arrive) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 629.0 Tm
+(out of order.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 610.0 Tm
+(* Partial Visibility, Bypass Resistance & Concurrency: Checked how the specification behaves when) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 596.0 Tm
+(observability is incomplete, events contend concurrently, or paths attempt to bypass boundary gates or) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 582.0 Tm
+(forge evidence.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 563.0 Tm
+(* Epistemic & IP Hygiene: Checked that claims match evidence levels and that internal mechanics stay) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 549.0 Tm
+(quarantined under Rule 26A.) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 526.0 Tm
+(B.2 Evidence Boundaries & What Remains for Empirical Validation) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 506.0 Tm
+(* Controlled Evaluation vs. Production Empirical Scale: Controlled staging and sandbox runs support) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 492.0 Tm
+(architectural reasoning and verify boundary-gate and authority logic under bounded conditions, but) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 478.0 Tm
+(multi-system production scale, high-concurrency tail latency, revocation propagation bounds, and) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 464.0 Tm
+(cross-boundary overhead require broader empirical benchmarking before any claim of general production) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 450.0 Tm
+(proof can be made.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 431.0 Tm
+(* Edge Cases & Downstream Settlement: Contested multi-hop delegation, delayed revocation propagation) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 417.0 Tm
+(under network partition, hardware/power scaling under varied loads, and institutional settlement rules) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 403.0 Tm
+(remain active empirical investigation items or belong to Paper Three.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 384.0 Tm
+(* M7 Empirical Horizon Boundary: Multi-hop boundary continuity proxies in M7 \(attestation continuity,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 370.0 Tm
+(stale-authority block rate, and pre-commitment halt rate\) are directly instrumentable in staged) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 356.0 Tm
+(multi-service runs, whereas longer-horizon institutional and cross-entity settlement effects remain) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 342.0 Tm
+(conditional modeling constructs until empirically measured and addressed in Paper Three.) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 319.0 Tm
+(PART 5 OF 5: APPENDICES C & D - CLAIM MATRIX, REGULATOR QUESTIONS & GLOSSARY) Tj
+/F2 13 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 291.0 Tm
+(APPENDIX C - CLAIM-TO-EVIDENCE MATRIX & PAPER ONE CLAIM COVERAGE) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 268.0 Tm
+(This appendix provides a structured audit and verification ledger linking Paper Two's core architectural) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 254.0 Tm
+(claims \(C1-C5\) to their supporting mechanisms, evidence classes, boundary conditions, falsification) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 240.0 Tm
+(criteria, and Paper Three boundaries, alongside a coverage ledger for Paper One diagnostic claims) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 226.0 Tm
+(\(P1.1-P1.5\) under Rule 26A.) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 203.0 Tm
+(C.1 Paper Two Core Claim-to-Evidence Matrix \(C1-C5\)) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 179.0 Tm
+([Claim | Core Architectural Claim | Mechanism & Section | Evidence Class & Scope | Boundary &) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 164.0 Tm
+(Falsification | Paper Three Boundary]) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 144.0 Tm
+(* C1 - Separating interception, observation/authority binding, and pre-commitment gating prevents bypass) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 130.0 Tm
+(and post-hoc-only oversight. - Macro-Topology, Layer Necessity & Non-Bypassable Chokepoint \(Sec. II-III,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 116.0 Tm
+(Diag. 1-2\) - Specification, comparative justification & controlled staging/sandbox checks; Rule 26A) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 102.0 Tm
+(parameters withheld; live production scale open. - Falsified if unmediated paths commit state without) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 88.0 Tm
+(crossing the gate under supported configurations. - Excludes post-verification institutional settlement &) Tj
+/F1 8.5 Tf
+0.42 0.45 0.50 rg
+1 0 0 1 54 34.0 Tm
+(3D Governance Estate - Paper Two: Architecture \(3D.Foundation\)   |   Page 22 of 27) Tj
+ET
+endstream
+endobj
+50 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 51 0 R >>
+endobj
+51 0 obj
+<< /Length 6313 >>
+stream
+BT
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 738.0 Tm
+(finality.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 719.0 Tm
+(* C2 - Binding erratic boundary signals to a steady reference over an isolated conduit reduces noise &) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 705.0 Tm
+(state leakage. - Synaptic Capture Layer & Synaptic Delivery Conduit \(Sec. IV, Diag. 3, App. A\) -) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 691.0 Tm
+(Specification & controlled evaluation; broad live-production scale pending. - Falsified if captured) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 677.0 Tm
+(telemetry leaks active execution state or fails steady reference binding. - Excludes macro-economic &) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 663.0 Tm
+(clearinghouse settlement.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 644.0 Tm
+(* C3 - Independent runtime coordinates \(Cartography\) and delegation/live-authority/lineage binding) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 630.0 Tm
+(\(Structural Attribution\) establish Governable Visibility. - Observational Layer, Runtime Authority &) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 616.0 Tm
+(Governable Visibility \(Sec. V, Diag. 4, App. A\) - Specification & controlled evaluation; independent) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 602.0 Tm
+(orthogonality across location & authority. - Falsified if location and authority cannot be distinguished) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 588.0 Tm
+(or if raw capability is conflated with valid authority. - Excludes legal/regulatory liability assignment.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 569.0 Tm
+(* C4 - Pre-commitment verification resolves candidate transitions into VERIFIED_COMPLIANT,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 555.0 Tm
+(VERIFIED_EXCEPTION, or UNATTESTED_HALT with evidence. - Clearinghouse Membrane, Intervention & 5-Stage) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 541.0 Tm
+(Exception Path \(Sec. VI, Diag. 5\) - Specification, adversarial challenge & staging/sandbox checks;) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 527.0 Tm
+(production tail-latency benchmarking open. - Falsified if unattested, revoked, or out-of-scope) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 513.0 Tm
+(transitions commit downstream state silently. - Excludes institutional dispute & financial settlement.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 494.0 Tm
+(* C5 - A Non-Destructive Overlay enables incremental boundary verification and runtime authority) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 480.0 Tm
+(enforcement without replacing core systems. - Non-Destructive Overlay & Visibility Lens \(Sec. VI-VII,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 466.0 Tm
+(App. B\) - Specification & staging/sandbox checks; enterprise migration scale requires empirical study. -) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 452.0 Tm
+(Falsified if adoption requires wholesale replacement of upstream execution engines. - Excludes) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 438.0 Tm
+(organizational & market adoption outcomes.) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 415.0 Tm
+(C.2 Paper One Diagnostic Claim Coverage Ledger \(P1.1-P1.5\)) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 391.0 Tm
+([Paper One ID | Diagnostic Premise from Paper One | Paper Two Coverage & Paper Three Boundary]) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 371.0 Tm
+(* P1.1 - Delegation and autonomous speed outpace static/post-hoc oversight. - Addressed structurally via) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 357.0 Tm
+(live authority checking and pre-commitment gating at the Clearinghouse Membrane \(Sec. III, V-VI\).) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 338.0 Tm
+(* P1.2 - Flat control planes allow unmonitored shortcuts and signal collisions. - Addressed via layer) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 324.0 Tm
+(separation, Synaptic Capture/Conduit, and Non-Bypassable Chokepoint \(Sec. III-IV\).) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 305.0 Tm
+(* P1.3 - Context and provenance loss obscure who acted under what authority. - Addressed via Cartography) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 291.0 Tm
+(and Structural Attribution \(delegation, lineage & live authority\) forming Governable Visibility \(Sec. V\).) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 272.0 Tm
+(* P1.4 - Visibility is a prerequisite before verification and trust can hold. - Operationalized by) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 258.0 Tm
+(binding observable telemetry, location, and authority prior to pre-commitment attestation \(Sec. V-VII\).) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 239.0 Tm
+(* P1.5 - Unresolved authority & state gaps create institutional & settlement risk. - Boundary enforcement) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 225.0 Tm
+(and attestation evidence specified in Paper Two \(Sec. VI\); institutional settlement & finality deferred) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 211.0 Tm
+(to Paper Three.) Tj
+/F2 13 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 184.0 Tm
+(APPENDIX D - REGULATOR QUESTIONS, GOVERNANCE & STAKEHOLDER ALIGNMENT) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 161.0 Tm
+(Regulators, legal counsel, auditors, and boards typically test systems through concrete oversight) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 147.0 Tm
+(questions rather than architectural diagrams alone. This appendix pairs direct questions a regulator or) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 133.0 Tm
+(oversight reviewer could ask with how Paper Two's mechanisms support verifiable evidence and control) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 119.0 Tm
+(design, alongside broader governance/standards mappings \(such as EU AI Act oversight/recordkeeping,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 105.0 Tm
+(ISO/IEC 42001 operational risk controls, NIST AI RMF governance, and privacy boundary isolation\).) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 91.0 Tm
+(Architectural alignment supports verifiable evidence and control design; it does not by itself constitute) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 77.0 Tm
+(formal legal certification or regulatory approval.) Tj
+/F1 8.5 Tf
+0.42 0.45 0.50 rg
+1 0 0 1 54 34.0 Tm
+(3D Governance Estate - Paper Two: Architecture \(3D.Foundation\)   |   Page 23 of 27) Tj
+ET
+endstream
+endobj
+52 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 53 0 R >>
+endobj
+53 0 obj
+<< /Length 6046 >>
+stream
+BT
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 738.0 Tm
+([Question a Regulator Could Ask | Primary Audience & Standards Context | How Paper Two Supports) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 723.0 Tm
+(Verifiable Control & Evidence]) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 703.0 Tm
+(* "Can you prove authority was valid at execution?" - Regulators, General Counsel, Law Firms, Audit) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 689.0 Tm
+(Leaders \(delegation & agency proof\) - Structural Attribution binds principal/delegation lineage, scope,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 675.0 Tm
+(and live validity at evaluation time, paired with pre-commitment attestation before state commits.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 656.0 Tm
+(* "Can you halt execution before state changes?" - Regulators, AI Governance Leaders, Runtime) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 642.0 Tm
+(Practitioners, CROs \(EU AI Act oversight & stop/quarantine\) - The Non-Bypassable Chokepoint and) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 628.0 Tm
+(Clearinghouse Membrane evaluate transitions pre-commitment and resolve unverified or out-of-bounds) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 614.0 Tm
+(actions into UNATTESTED_HALT.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 595.0 Tm
+(* "Can you prove revocation propagated in time?" - Regulators, CISOs, Runtime Practitioners, Audit) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 581.0 Tm
+(Leaders \(revocation & intervention liveness\) - Live authority checks evaluate revocation/hold state prior) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 567.0 Tm
+(to commitment, and non-deployment rules explicitly flag stale revocation propagation as a deployment) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 553.0 Tm
+(blocker.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 534.0 Tm
+(* "Can you demonstrate who approved or scoped what?" - General Counsel, Law Firms, Compliance Leaders,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 520.0 Tm
+(Audit Leaders \(ISO/IEC 42001 & accountability\) - Structural Attribution and the five-stage) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 506.0 Tm
+(VERIFIED_EXCEPTION path bind delegation scope, exception metadata, and disposition records prior to) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 492.0 Tm
+(downstream release.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 473.0 Tm
+(* "Can you trace causal lineage and boundary evidence without exposing raw payloads?" - Privacy Counsel,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 459.0 Tm
+(Regulators, Assurance Specialists, Verification Teams \(privacy & EU AI Act recordkeeping\) - Synaptic) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 445.0 Tm
+(Capture/Conduit isolates telemetry transport while Cartography and Structural Attribution record) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 431.0 Tm
+(coordinates and lineage without leaking unapproved payload data.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 412.0 Tm
+(* "How do you bound risk, failure modes, and assurance claims?" - CROs, Board Members, Standards) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 398.0 Tm
+(Professionals, AI Assurance Specialists \(NIST AI RMF & assurance\) - Pairs explicit adversarial challenge,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 384.0 Tm
+(non-deployment boundaries, observable metric proxies \(M1-M7\), and claim-to-evidence falsification) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 370.0 Tm
+(criteria.) Tj
+/F2 13 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 343.0 Tm
+(CONCEPT-FIRST GLOSSARY \(PAPER ONE -> PAPER TWO -> PAPER THREE\)) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 320.0 Tm
+(This glossary defines key concepts in plain language first, moving from problem diagnosis \(Paper One\)) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 306.0 Tm
+(through governance architecture \(Paper Two\) to institutional consequences \(Paper Three\).) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 287.0 Tm
+(* Boundary Variance \(Paper One -> Paper Two\): Differences or conflicts between expected and observed) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 273.0 Tm
+(state, delegation, or timing as autonomous actions cross system boundaries; captured into structured) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 259.0 Tm
+(descriptors in Section IV.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 240.0 Tm
+(* Non-Bypassable Chokepoint \(Paper Two\): A mandatory structural control point that every governed) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 226.0 Tm
+(transition must pass through without shortcuts, unmediated routes, or side-channel workarounds \(Section) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 212.0 Tm
+(III\).) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 193.0 Tm
+(* Synaptic Capture Layer \(Paper Two\): A boundary capture component \(plain-language equivalent: Boundary) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 179.0 Tm
+(Signal Conditioning & Capture Stage\) that intercepts discontinuous, uncoordinated state transitions) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 165.0 Tm
+(across a structural junction and locks them onto a steady reference before downstream evaluation-a) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 151.0 Tm
+(structural junction concept with zero biological claim \(Section IV\).) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 132.0 Tm
+(* Synaptic Delivery Conduit \(Paper Two\): An isolated transport path \(plain-language equivalent: Isolated) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 118.0 Tm
+(Boundary-Telemetry Transport Channel\) carrying captured telemetry descriptors across boundaries without) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 104.0 Tm
+(colliding with active execution traffic or leaking internal state \(Section IV\).) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 85.0 Tm
+(* Runtime Authority Validity \(Paper Two\): Whether an actor's authority, delegation chain, scope, and) Tj
+/F1 8.5 Tf
+0.42 0.45 0.50 rg
+1 0 0 1 54 34.0 Tm
+(3D Governance Estate - Paper Two: Architecture \(3D.Foundation\)   |   Page 24 of 27) Tj
+ET
+endstream
+endobj
+54 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 55 0 R >>
+endobj
+55 0 obj
+<< /Length 6080 >>
+stream
+BT
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 738.0 Tm
+(non-revoked status are actively valid at the exact boundary and moment of transition evaluation-distinct) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 724.0 Tm
+(from static capability or post-hoc logs \(Section V\).) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 705.0 Tm
+(* Cartography \(Paper Two\): Preserving runtime execution coordinates and topological context across) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 691.0 Tm
+(distributed paths-distinct from visual diagrams, charts, or network maps \(Section V\).) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 672.0 Tm
+(* Structural Attribution \(Paper Two\): Binding causal lineage, provenance, delegation scope, and live) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 658.0 Tm
+(authority/revocation status to execution events independently of raw capability or post-hoc logs \(Section) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 644.0 Tm
+(V\).) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 625.0 Tm
+(* Structural Attestation \(Paper Two\): Independent pre-commitment boundary verification confirming that a) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 611.0 Tm
+(candidate transition satisfies required authority, delegation, and state invariants before taking) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 597.0 Tm
+(effect-distinct from attribution alone \(Section V-VI\).) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 578.0 Tm
+(* Governable Visibility \(Paper Two\): The structural property of runtime state in which location) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 564.0 Tm
+(coordinates \(Cartography\) and causal/delegation/authority bindings \(Structural Attribution\) are bound) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 550.0 Tm
+(prior to boundary gating \(Section V\).) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 531.0 Tm
+(* Clearinghouse Membrane \(Paper Two -> Paper Three\): A selective pre-commitment verification boundary that) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 517.0 Tm
+(checks live authority validity, delegation bounds, confidence, and state invariants before execution) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 503.0 Tm
+(commits, separate from Paper Three's post-verification institutional settlement \(Section VI\).) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 484.0 Tm
+(* VERIFIED_COMPLIANT / VERIFIED_EXCEPTION / UNATTESTED_HALT \(Paper Two\): The three explicit operational) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 470.0 Tm
+(states produced at the verification gate: cleared with attestation, routed through a controlled) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 456.0 Tm
+(five-stage exception/intervention path, or halted before state commit \(Section VI\).) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 437.0 Tm
+(* Non-Destructive Overlay \(Paper Two\): An additive control and verification layer placed over existing) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 423.0 Tm
+(systems and boundaries without requiring wholesale replacement of core applications \(Section VI\).) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 404.0 Tm
+(* Rule 26A \(Paper Two - Disclosure Hygiene\): The publication rule withholding internal thresholds,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 390.0 Tm
+(constants, tuning parameters, test procedures, and replication blueprints so evaluators can scrutinize) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 376.0 Tm
+(structure safely \(Front Matter, Appendices A-D\).) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 357.0 Tm
+(* Institutional Settlement & Finality \(Paper Three\): The downstream institutional, legal, regulatory,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 343.0 Tm
+(economic, and clearinghouse resolution mechanisms examined in Paper Three once runtime verification and) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 329.0 Tm
+(evidentiary records exist \(Section VII, Appendix C\).) Tj
+/F2 13 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 302.0 Tm
+(SECTION VIII - THE ARCHITECTURAL HANDOFF) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 276.0 Tm
+(1. What Paper Two Has Established) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 255.0 Tm
+(Paper Two specifies the architectural conditions required to move distributed autonomous execution out of) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 241.0 Tm
+(retrospective reconstruction and into verifiable runtime governance. Across a non-destructive) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 227.0 Tm
+(augmentation overlay, it establishes governable visibility, continuous runtime authority validity, causal) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 213.0 Tm
+(and structural attribution, structural attestation, and pre-commitment boundary gating-demonstrating how) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 199.0 Tm
+(state transitions can be evaluated and bounded before commitment rather than audited after failure.) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 176.0 Tm
+(2. Questions Architecture Alone Cannot Answer) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 155.0 Tm
+(Proving that runtime authority, attribution, and pre-commitment boundary verification are architecturally) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 141.0 Tm
+(coherent does not by itself determine how institutions, markets, and oversight regimes adapt once those) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 127.0 Tm
+(capabilities exist. Architectural verification resolves whether a transition is valid at the boundary; it) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 113.0 Tm
+(does not resolve downstream settlement finality, how organizational trust models shift when runtime) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 99.0 Tm
+(evidence replaces post-hoc narrative, why adoption is economically rational across legacy estates, how) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 85.0 Tm
+(multi-entity federation forms without central command, or how regulatory and audit standards evolve when) Tj
+/F1 8.5 Tf
+0.42 0.45 0.50 rg
+1 0 0 1 54 34.0 Tm
+(3D Governance Estate - Paper Two: Architecture \(3D.Foundation\)   |   Page 25 of 27) Tj
+ET
+endstream
+endobj
+56 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 57 0 R >>
+endobj
+57 0 obj
+<< /Length 6346 >>
+stream
+BT
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 738.0 Tm
+(live boundary evidence is available. Conversely, leaving execution boundaries unverified as autonomous) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 724.0 Tm
+(delegation scales leaves institutions absorbing silent stale-authority commits, contested provenance, and) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 710.0 Tm
+(post-incident liability exposure without pre-commitment proof.) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 687.0 Tm
+(3. Forward Scope: From Pre-Commitment Verification to Institutional Outcomes) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 666.0 Tm
+(Each architectural capability established in Paper Two transfers a concrete set of institutional) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 652.0 Tm
+(obligations forward to Paper Three:) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 633.0 Tm
+(* The Dimensional Era & Capture Fidelity: Why governance effectiveness increasingly depends on observing) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 619.0 Tm
+(and reconciling execution locus, causal lineage, live authority, verification, settlement, and) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 605.0 Tm
+(accountability concurrently rather than as isolated planar controls.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 586.0 Tm
+(* Settlement & Evidentiary Trust: How boundary validation propagates into downstream settlement cascades) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 572.0 Tm
+(and replaces competing post-hoc reconstructions with verifiable pre-commitment records.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 553.0 Tm
+(* Authority Infrastructure & Adoption Economics: How continuous runtime authority operates as) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 539.0 Tm
+(institutional infrastructure and how incremental overlay deployment changes capital and risk trade-offs.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 520.0 Tm
+(* Institutional Friction & Federation: How clearer authority boundaries redistribute internal discretion) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 506.0 Tm
+(and enable cross-entity federation through shared evidentiary standards.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 487.0 Tm
+(* Regulatory & Audit Alignment: How oversight shifts from static periodic attestations toward continuous) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 473.0 Tm
+(control integrity, revocation responsiveness, and documented exception handling.) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 450.0 Tm
+(Cross-Functional Review Handoff & Unresolved Institutional Implications \(Paper Three Bridge\)) Tj
+/F2 11 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 426.0 Tm
+([Review Function | Scrutiny Focus & Paper Three Question | Institutional Shift]) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 406.0 Tm
+(* Legal, Counsel & Compliance - Where authority, delegation scope, and live revocation are checked prior) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 392.0 Tm
+(to commitment, legal review centers on whether proof held at execution-and how disputed exceptions or) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 378.0 Tm
+(delayed obligations settle across organizations once live boundary evidence replaces retrospective) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 364.0 Tm
+(narrative \(Paper Three, January 8, 2027\). - Liability analysis moves from post-hoc reconstruction to) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 350.0 Tm
+(verifiable pre-commitment authority and revocation state.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 331.0 Tm
+(* Security & Architecture - Attention centers on whether boundary isolation walls, closed routing, and) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 317.0 Tm
+(revocation/partition bounds keep side channels and stale authority out of downstream state without) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 303.0 Tm
+(forcing a wholesale rebuild of existing systems. - Non-bypassable boundary routing and bounded revocation) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 289.0 Tm
+(propagation anchor enforcement across existing infrastructure.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 270.0 Tm
+(* Audit, Risk & Assurance - Scrutiny turns to whether pre-commitment attestations, five-stage exception) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 256.0 Tm
+(records, and halt artifacts are falsifiable-and how oversight standards adapt when live boundary proof) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 242.0 Tm
+(exists ahead of Paper Three settlement. - Falsifiable runtime evidence links boundary verification to) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 228.0 Tm
+(Paper Three's institutional accountability and oversight model.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 209.0 Tm
+(* Executive & Board Oversight - Leadership weighs scoped boundary pilots and incremental adoption) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 195.0 Tm
+(trade-offs against the cross-entity settlement finality, liability allocation, and regulatory alignment) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 181.0 Tm
+(carried forward into Paper Three. - Paper Three resolves multi-entity settlement, liability attachment,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 167.0 Tm
+(and regulatory oversight once verification is in place.) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 147.0 Tm
+(The architecture specified in Paper Two solves the problem of visibility, authority validity,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 133.0 Tm
+(attribution, attestation, and pre-commitment verification. It does not by itself explain what becomes) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 119.0 Tm
+(possible-or what institutional assumptions must change-once these capabilities exist. Those) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 105.0 Tm
+(institutional, regulatory, economic, and settlement consequences form the subject of Paper Three:) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 91.0 Tm
+(Outcomes: Governance in the Dimensional Era: Settlement, Institutional Accountability, and Governance in) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 77.0 Tm
+(the Compute Era \(scheduled January 8, 2027, canonical archive at 3D.Foundation\). Until the institutional) Tj
+/F1 8.5 Tf
+0.42 0.45 0.50 rg
+1 0 0 1 54 34.0 Tm
+(3D Governance Estate - Paper Two: Architecture \(3D.Foundation\)   |   Page 26 of 27) Tj
+ET
+endstream
+endobj
+58 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 59 0 R >>
+endobj
+59 0 obj
+<< /Length 1484 >>
+stream
+BT
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 738.0 Tm
+(layer resolves how organizations settle disputes, attach legal liability, govern multi-entity federation,) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 724.0 Tm
+(and adapt regulatory oversight around live runtime proof, the governance reasoning chain remains) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 710.0 Tm
+(structurally incomplete-making those unresolved institutional debts the direct mandate inherited by Paper) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 696.0 Tm
+(Three.) Tj
+/F2 13 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 669.0 Tm
+(PUBLICATION, VERIFICATION & RETRIEVAL RECORD) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 646.0 Tm
+(Recommended Citation: 3D Governance Estate Research Division. \(2026\). Paper Two: Architecture: Governable) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 632.0 Tm
+(Visibility, Structural Attribution, and Boundary Verification \(Version 1.0\). 3D Governance Estate) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 618.0 Tm
+(Research Series \(Paper 2 of 3\). 3D.Foundation) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 598.0 Tm
+(Verification Record: Available at Official Verification Portal \(3D.Foundation/Verification\)) Tj
+/F1 10 Tf
+0.102 0.102 0.102 rg
+1 0 0 1 54 578.0 Tm
+(Institutional Correspondence & Governance Intake: legal@3d.foundation) Tj
+/F1 8.5 Tf
+0.42 0.45 0.50 rg
+1 0 0 1 54 34.0 Tm
+(3D Governance Estate - Paper Two: Architecture \(3D.Foundation\)   |   Page 27 of 27) Tj
+ET
+endstream
+endobj
+60 0 obj
+<< /Type /Annot /Subtype /Link /Rect [62.0 199.0 494.3 213.5] /Border [0 0 0] /Dest [12 0 R /XYZ 54 728.0 0] >>
+endobj
+61 0 obj
+<< /Type /Annot /Subtype /Link /Rect [62.0 180.0 532.3 194.5] /Border [0 0 0] /Dest [16 0 R /XYZ 54 232.0 0] >>
+endobj
+62 0 obj
+<< /Type /Annot /Subtype /Link /Rect [62.0 161.0 518.0 175.5] /Border [0 0 0] /Dest [26 0 R /XYZ 54 632.0 0] >>
+endobj
+63 0 obj
+<< /Type /Annot /Subtype /Link /Rect [62.0 142.0 513.3 156.5] /Border [0 0 0] /Dest [30 0 R /XYZ 54 131.0 0] >>
+endobj
+64 0 obj
+<< /Type /Annot /Subtype /Link /Rect [62.0 123.0 527.5 137.5] /Border [0 0 0] /Dest [40 0 R /XYZ 54 750.0 0] >>
+endobj
+65 0 obj
+<< /Type /Annot /Subtype /Link /Rect [62.0 104.0 518.0 118.5] /Border [0 0 0] /Dest [42 0 R /XYZ 54 187.0 0] >>
+endobj
+66 0 obj
+<< /Type /Annot /Subtype /Link /Rect [62.0 85.0 480.0 99.5] /Border [0 0 0] /Dest [50 0 R /XYZ 54 201.0 0] >>
+endobj
+67 0 obj
+<< /Type /Annot /Subtype /Link /Rect [62.0 735.0 418.3 749.5] /Border [0 0 0] /Dest [54 0 R /XYZ 54 319.0 0] >>
+endobj
+68 0 obj
+<< /Title (Executive & Regulatory Brief \(Boards, CROs, General Counsel, Regulators\) \(p. 4\)) /Parent 5 0 R /Next 69 0 R /Dest [12 0 R /XYZ 54 728.0 0] >>
+endobj
+69 0 obj
+<< /Title (Section III - Macro-Topology, Competing Alternatives & Non-Bypassable Chokepoint \(p. 6\)) /Parent 5 0 R /Prev 68 0 R /Next 70 0 R /Dest [16 0 R /XYZ 54 232.0 0] >>
+endobj
+70 0 obj
+<< /Title (Section V - Runtime Authority Validity, Cartography & Structural Attribution \(p. 11\)) /Parent 5 0 R /Prev 69 0 R /Next 71 0 R /Dest [26 0 R /XYZ 54 632.0 0] >>
+endobj
+71 0 obj
+<< /Title (Section VI - Clearinghouse Membrane, Adversarial Challenge & Non-Deployment \(p. 13\)) /Parent 5 0 R /Prev 70 0 R /Next 72 0 R /Dest [30 0 R /XYZ 54 131.0 0] >>
+endobj
+72 0 obj
+<< /Title (Section VII - Consolidated Visibility Lens & Mid-Flight Revocation Walkthrough \(p. 18\)) /Parent 5 0 R /Prev 71 0 R /Next 73 0 R /Dest [40 0 R /XYZ 54 750.0 0] >>
+endobj
+73 0 obj
+<< /Title (Appendix A & B - Sanitized Formalization, Metric Ladder \(M1-M7\) & Evaluation \(p. 19\)) /Parent 5 0 R /Prev 72 0 R /Next 74 0 R /Dest [42 0 R /XYZ 54 187.0 0] >>
+endobj
+74 0 obj
+<< /Title (Appendix D - Regulator Questions, Governance & Stakeholder Alignment \(p. 23\)) /Parent 5 0 R /Prev 73 0 R /Next 75 0 R /Dest [50 0 R /XYZ 54 201.0 0] >>
+endobj
+75 0 obj
+<< /Title (Section VIII - The Architectural Handoff to Paper Three \(p. 25\)) /Parent 5 0 R /Prev 74 0 R /Dest [54 0 R /XYZ 54 319.0 0] >>
+endobj
+xref
+0 76
+0000000000 65535 f 
+0000000009 00000 n 
+0000000097 00000 n 
+0000000336 00000 n 
+0000000406 00000 n 
+0000000481 00000 n 
+0000000554 00000 n 
+0000000690 00000 n 
+0000005619 00000 n 
+0000005755 00000 n 
+0000011996 00000 n 
+0000012193 00000 n 
+0000018384 00000 n 
+0000018539 00000 n 
+0000024401 00000 n 
+0000024539 00000 n 
+0000030673 00000 n 
+0000030811 00000 n 
+0000036773 00000 n 
+0000036911 00000 n 
+0000043411 00000 n 
+0000043549 00000 n 
+0000049367 00000 n 
+0000049505 00000 n 
+0000055221 00000 n 
+0000055359 00000 n 
+0000059738 00000 n 
+0000059876 00000 n 
+0000065914 00000 n 
+0000066052 00000 n 
+0000071891 00000 n 
+0000072029 00000 n 
+0000076421 00000 n 
+0000076559 00000 n 
+0000083181 00000 n 
+0000083319 00000 n 
+0000090014 00000 n 
+0000090152 00000 n 
+0000096514 00000 n 
+0000096652 00000 n 
+0000101848 00000 n 
+0000101986 00000 n 
+0000107839 00000 n 
+0000107977 00000 n 
+0000114219 00000 n 
+0000114357 00000 n 
+0000120814 00000 n 
+0000120952 00000 n 
+0000127283 00000 n 
+0000127421 00000 n 
+0000133156 00000 n 
+0000133294 00000 n 
+0000139660 00000 n 
+0000139798 00000 n 
+0000145897 00000 n 
+0000146035 00000 n 
+0000152168 00000 n 
+0000152306 00000 n 
+0000158705 00000 n 
+0000158843 00000 n 
+0000160380 00000 n 
+0000160508 00000 n 
+0000160636 00000 n 
+0000160764 00000 n 
+0000160892 00000 n 
+0000161020 00000 n 
+0000161148 00000 n 
+0000161274 00000 n 
+0000161402 00000 n 
+0000161575 00000 n 
+0000161767 00000 n 
+0000161956 00000 n 
+0000162144 00000 n 
+0000162335 00000 n 
+0000162526 00000 n 
+0000162707 00000 n 
+trailer
+<< /Size 76 /Root 1 0 R >>
+startxref
+162862
+%%EOF
