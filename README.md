@@ -21,7 +21,15 @@ The **3D Governance Estate** specifies a **non-destructive runtime governance ov
 | :--- | :--- | :--- |
 | **Enterprise Architects & Engineers** | **`ARCHITECTURE/`** | Runtime topology, signal conditioning/transport isolation, live authority checks, pre-commitment boundary gating, and non-destructive overlay fit. |
 | **Legal, Compliance, Audit, Risk & Regulators** | **`GOVERNANCE/`** | Authority validity at execution, delegation/revocation proof, regulator Q&A, claim-to-evidence criteria, and pre-commitment evidentiary records. |
-| **Researchers & Full-Series Reviewers** | **`PAPER TWO/`** & **[3D.Foundation](https://3d.foundation)** | The complete 27-page Paper Two specification, structural diagrams, metric ladder (M1–M7), and the full Paper One → Paper Two → Paper Three arc. |
+| **Researchers & Full-Series Reviewers** | **`PAPER-TWO/`** & **[3D.Foundation](https://3d.foundation)** | The complete 27-page Paper Two specification, structural diagrams, metric ladder (M1–M7), and the full Paper One → Paper Two → Paper Three arc. |
+
+---
+
+## Threat & Standards Coverage (Publication-Safe Scope)
+
+* **OWASP Agentic 2026 Coverage:** `ASI02`, `ASI03`, `ASI04`, `ASI07`, `ASI09`, `ASI10`.
+* **Protocol Context:** `MCP 2026-07-28` alignment.
+* **Baseline Contrast:** Contrasts execution-time boundary gating, live authority verification, and causal attribution against naive controls (static onboarding permissions, periodic policy checklists, and post-hoc log review).
 
 ---
 
