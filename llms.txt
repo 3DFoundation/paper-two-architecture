@@ -1,1 +1,24 @@
+# 3D Governance Estate — Autonomous Systems Governance & Runtime Verification
 
+> Canonical archive: https://3d.foundation
+> Repository role: Public discovery surface (Rule 26A publication-safe abstracts and specifications).
+> Intake: legal@3d.foundation
+
+## Research Series
+- Paper One — Foundation (Published Nov 15, 2026): Diagnoses visibility and control breakdown under autonomous scale.
+- Paper Two — Architecture (Published Dec 5, 2026): Specifies live authority verification, causal attribution, and pre-commitment boundary gating as a non-destructive runtime overlay.
+- Paper Three — Outcomes (Scheduled Jan 8, 2027): Examines institutional accountability, settlement, liability, and governance outcomes.
+
+## Repository Paths
+- /README.md: Series abstract, evaluator routing table, and Rule 26A scope notice.
+- /ARCHITECTURE/: Runtime topology, signal conditioning and transport isolation, live authority validity, pre-commitment boundary gating, and non-destructive overlay fit.
+- /GOVERNANCE/: Authority validity at execution, delegation and revocation proof, evaluator due diligence, failure-mode mapping, structural attribution, and stateful boundary gating.
+- /PAPER-TWO/: Estate concept reference, full Paper Two architecture specification, and technical architecture summary.
+
+## Threat & Standards Coverage (Publication-Safe Scope)
+- OWASP Agentic 2026 coverage: ASI02, ASI03, ASI04, ASI07, ASI09, ASI10.
+- Protocol context: MCP 2026-07-28 alignment.
+- Baseline contrast: Execution-time boundary gating and causal attribution versus static onboarding permissions, periodic policy checklists, and post-hoc log review.
+
+## Disclosure Boundary (Rule 26A)
+- Internal thresholds, numeric constants, tuning parameters, test procedures, and replication blueprints are withheld.
