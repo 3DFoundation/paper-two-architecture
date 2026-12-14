@@ -1,24 +1,37 @@
 # 3D Governance Estate — Autonomous Systems Governance & Runtime Verification
-
-> Canonical archive: https://3d.foundation
-> Repository role: Public discovery surface (Rule 26A publication-safe abstracts and specifications).
+> Canonical archive: https://3d.foundation (GitHub = discovery surface only)
+> Scope: Specification-only (no runnable source code); Rule 26A & Rule 49A enforced
 > Intake: legal@3d.foundation
 
 ## Research Series
-- Paper One — Foundation (Published Nov 15, 2026): Diagnoses visibility and control breakdown under autonomous scale.
-- Paper Two — Architecture (Published Dec 5, 2026): Specifies live authority verification, causal attribution, and pre-commitment boundary gating as a non-destructive runtime overlay.
-- Paper Three — Outcomes (Scheduled Jan 8, 2027): Examines institutional accountability, settlement, liability, and governance outcomes.
+- Paper One — Foundation (Published Nov 15, 2026): Visibility and control breakdown at scale.
+- Paper Two — Architecture (Published Dec 5, 2026): Live authority verification, causal attribution, and pre-commitment boundary gating.
+- Paper Three — Outcomes (Scheduled Jan 8, 2027): Institutional accountability and settlement.
 
-## Repository Paths
-- /README.md: Series abstract, evaluator routing table, and Rule 26A scope notice.
-- /ARCHITECTURE/: Runtime topology, signal conditioning and transport isolation, live authority validity, pre-commitment boundary gating, and non-destructive overlay fit.
-- /GOVERNANCE/: Authority validity at execution, delegation and revocation proof, evaluator due diligence, failure-mode mapping, structural attribution, and stateful boundary gating.
-- /PAPER-TWO/: Estate concept reference, full Paper Two architecture specification, and technical architecture summary.
+## Frozen 12-Asset PDF Manifest
+- Estate Concept Reference.pdf
+- Paper Two Technical Architecture Summary.pdf
+- Paper Two Architecture - 3D Governance Estate.pdf
+- ARCHITECTURE/Runtime Localization (Governability Cartography).pdf
+- ARCHITECTURE/Runtime Authority Validity and Live Revocation.pdf
+- ARCHITECTURE/Pre-Commitment Verification and Boundary Gating.pdf
+- ARCHITECTURE/Non-Destructive Governance Overlay.pdf
+- GOVERNANCE/Structural Attribution and Attestation.pdf
+- GOVERNANCE/Stateful Boundary Gating and Unauthorized Trajectories.pdf
+- GOVERNANCE/Failure Modes and Resolution Mapping.pdf
+- GOVERNANCE/Evaluator Due Diligence and Reviewer Defense.pdf
+- GOVERNANCE/Governance Summary (Paper Two).pdf
 
-## Threat & Standards Coverage (Publication-Safe Scope)
-- OWASP Agentic 2026 coverage: ASI02, ASI03, ASI04, ASI07, ASI09, ASI10.
-- Protocol context: MCP 2026-07-28 alignment.
-- Baseline contrast: Execution-time boundary gating and causal attribution versus static onboarding permissions, periodic policy checklists, and post-hoc log review.
+## Role-Based Quick Picks
+- Architects & Systems Leads: ARCHITECTURE/Runtime Localization (Governability Cartography).pdf; ARCHITECTURE/Non-Destructive Governance Overlay.pdf
+- Runtime Security & Platform: ARCHITECTURE/Runtime Authority Validity and Live Revocation.pdf; ARCHITECTURE/Pre-Commitment Verification and Boundary Gating.pdf
+- Legal, Audit & Assurance: GOVERNANCE/Structural Attribution and Attestation.pdf; GOVERNANCE/Failure Modes and Resolution Mapping.pdf; GOVERNANCE/Evaluator Due Diligence and Reviewer Defense.pdf
+- Regulators & Oversight: GOVERNANCE/Stateful Boundary Gating and Unauthorized Trajectories.pdf; GOVERNANCE/Governance Summary (Paper Two).pdf
 
-## Disclosure Boundary (Rule 26A)
-- Internal thresholds, numeric constants, tuning parameters, test procedures, and replication blueprints are withheld.
+## Q4 2026 Discovery Vectors & Standards
+- OWASP Top 10 for Agentic Applications 2026: ASI02, ASI03, ASI04, ASI07, ASI09, ASI10 (see README.md for Full / Partial / Out of Boundary mapping).
+- MCP Authorization Spec (2026-07-28): MCP, confused deputy, Protected Resource Metadata discovery (RFC 9728), token audience binding (resource indicator parameter, RFC 8707), scope accumulation, authorization-server mix-up protection (client-side iss validation, RFC 9207 Section 2.4), Dynamic Client Registration deprecation; agent action records.
+
+## Disclosure & Falsification Boundary (Rule 26A)
+- Internal thresholds, numeric constants, tuning parameters, raw telemetry, and replication blueprints are withheld.
+- Falsification criteria are specified per brief; no unmeasured global-scale production claims are asserted.
