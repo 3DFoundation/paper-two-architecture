@@ -1,5 +1,5 @@
 # 3D Governance Estate — Autonomous Systems Governance & Runtime Verification
-
+> **Author:** Colin Phillips — Lead Architect, 3D Governance Estate / 3D.Foundation
 > **Canonical Archive:** **[3D.Foundation](https://3d.foundation)**
 > **Specification-Only & Rule 26A Notice:** This repository publishes architectural specifications, invariants, falsification criteria, and evaluation briefs—not runnable source code. Internal thresholds, numeric constants, tuning parameters, raw telemetry, and replication blueprints are withheld under **Rule 26A**. GitHub operates strictly as a structured discovery surface; **3D.Foundation** is the canonical archive.
 
