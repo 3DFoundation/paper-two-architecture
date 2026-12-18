@@ -1,0 +1,26 @@
+Copyright (c) 2026 Colin Phillips / 3D Governance Estate (3D.Foundation).
+All rights reserved.
+
+Specification-Only Public Notice (Rule 26A):
+This repository contains public architectural specifications, invariants,
+falsification criteria, and evaluation briefs—not runnable source code.
+
+1. Read & Reference Permission: You are granted permission to read, link to,
+   share, and cite these public specification documents for non-commercial
+   evaluation, review, research, and discussion, provided that clear
+   attribution is given to Colin Phillips and 3D.Foundation.
+
+2. No License to Underlying IP: Nothing in this repository grants any
+   express or implied license, right, or freedom to operate under any
+   patents, patent applications, trade secrets, or proprietary architectures
+   of Colin Phillips or 3D Governance Estate.
+
+3. Withheld Internals: Internal thresholds, numeric constants, tuning
+   parameters, raw telemetry, and replication blueprints are withheld under
+   Rule 26A.
+
+4. No Warranty: These materials are provided "as is", without warranty of
+   any kind, express or implied.
+
+Canonical Archive: https://3d.foundation
+Author / Contact: Colin Phillips (Lead Architect)
